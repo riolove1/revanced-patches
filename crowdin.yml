@@ -1,2 +1,6 @@
 preserve_hierarchy: true
-files: []
+
+files:
+  - source: /patches/src/main/resources/youtube/settings/host/values/strings.xml
+    translation: /patches/src/main/resources/youtube/translations/%two_letters_code%-rJP/strings.xml
+    type: android
