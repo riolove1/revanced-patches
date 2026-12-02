@@ -331,16 +331,21 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
 この問題を解決するには、[動画ストリームを偽装] をオンにして、[偽装するクライアント] を「TV Simply」または「visionOS」に変更してください。"</string>
     <string name="morphe_livestream_dvr_summary">本来はシーク機能が制限される場合も含め、すべてのライブ配信でシーク機能が利用可能になります</string>
     <string name="morphe_livestream_dvr_title">すべてのライブ配信で DVR を有効化</string>
+    <string name="morphe_miniplayer_glass_bottom_spacing_summary">Sets the gap below the glass miniplayer</string>
+    <string name="morphe_miniplayer_glass_bottom_spacing_title">Glass miniplayer bottom spacing</string>
     <string name="morphe_miniplayer_glass_summary">ミニプレーヤーを、ガラス風ナビゲーション バーのように角が丸みを帯びた半透明のガラスとして表示します。[ガラス風ナビゲーション バー] の設定を有効にする必要があります</string>
     <string name="morphe_miniplayer_glass_title">ガラス ミニプレイヤー</string>
     <string name="morphe_music_package_name_summary">YouTube Music の代わりに呼び出すインストール済みの音楽アプリのパッケージ名です。</string>
     <string name="morphe_music_package_name_title">音楽アプリのパッケージ名</string>
+    <string name="morphe_native_downloads_summary">Save videos and playlists using YouTube downloads. Disable to use the configured downloader</string>
+    <string name="morphe_native_downloads_title">Native downloads</string>
     <string name="morphe_navigation_bar_glass_edge_summary">ガラス風ナビゲーション バーの周囲に細い縁線を描画します</string>
     <string name="morphe_navigation_bar_glass_edge_title">ガラス風ナビゲーション バーの端</string>
     <string name="morphe_navigation_bar_glass_opacity_summary">ガラス風ナビゲーション バーの透明度を設定します (0 は透明、100 は不透明)</string>
     <string name="morphe_navigation_bar_glass_opacity_title">ガラスの不透明度</string>
     <string name="morphe_navigation_bar_glass_round_summary">ガラス風ナビゲーション バーの端を、ガラス風ミニプレーヤーのような角張った形状ではなく、丸みを帯びた形状にします</string>
     <string name="morphe_navigation_bar_glass_round_title">丸みを帯びたガラス風ナビゲーション バー</string>
+    <string name="morphe_navigation_bar_glass_size_bottom_spacing">Bottom spacing</string>
     <string name="morphe_navigation_bar_glass_size_button_spacing">ボタンの間隔</string>
     <string name="morphe_navigation_bar_glass_size_buttons_shown">表示ボタン: %2$s 個中 %1$s 個</string>
     <string name="morphe_navigation_bar_glass_size_height">高さ</string>
@@ -363,6 +368,7 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_oauth2_toast_invalid">VR ログイントークンが無効です。もう一度 VR にログインしてみてください。</string>
     <string name="morphe_oauth2_toast_reset">Android VR からログアウトしました</string>
     <string name="morphe_offline_video_quality_1440p">Quad HD（1440p）</string>
+    <string name="morphe_offline_video_quality_2160p">4K (2160p)</string>
     <string name="morphe_open_channel_of_live_avatar_summary">ライブ配信中のチャンネルアイコンをタップした際に、ライブ配信ではなくチャンネルページを開きます。</string>
     <string name="morphe_open_channel_of_live_avatar_title">ライブ配信中のチャンネルアイコンからチャンネルを開く</string>
     <string name="morphe_open_videos_fullscreen_title">動画を全画面表示で再生</string>
@@ -573,6 +579,8 @@ YouTube Premium に加入している場合、この設定は必要ない可能�
     <string name="morphe_theme_settings_title">テーマの設定</string>
     <string name="morphe_ungroup_notifications_summary">チャンネルのグループ化されたアップロード動画を、それぞれ個別の通知として表示します</string>
     <string name="morphe_ungroup_notifications_title">通知のグループ化を解除</string>
+    <string name="morphe_unlock_queue_summary">Unlocks YouTube’s video queue</string>
+    <string name="morphe_unlock_queue_title">Unlock queue</string>
     <string name="morphe_video_action_bar_layout_entry_2">クラシック（1 行）</string>
     <string name="morphe_video_action_bar_layout_entry_4">クラシック（2 行）</string>
     <string name="morphe_video_action_bar_layout_title">動画アクションバーのレイアウト</string>
@@ -1108,12 +1116,16 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_gemini_error_transcription_parse">文字起こしデータの解析に失敗しました。</string>
     <string name="revanced_gemini_error_translation_failed">Gemini 翻訳に失敗しました</string>
     <string name="revanced_gemini_error_translation_parse_failed">Gemini 翻訳の解析に失敗しました</string>
+    <string name="revanced_gemini_google_search_summary">Let Gemini search the web for summaries and chat answers, with source links. Gemini 3 Search Grounding requires paid Gemini API access with available quota. Google AI subscription plans do not include paid API access, API billing is separate. Additional API charges may apply</string>
+    <string name="revanced_gemini_google_search_title">Ground with Google Search</string>
     <string name="revanced_gemini_highlight_words_summary">動画字幕で話されている単語を一つずつ強調表示します。</string>
     <string name="revanced_gemini_highlight_words_title">話された単語を強調表示</string>
     <string name="revanced_gemini_loading_default">読み込み中…</string>
     <string name="revanced_gemini_loading_summarize">動画を要約中…</string>
     <string name="revanced_gemini_loading_transcribe">動画の文字起こし中…</string>
     <string name="revanced_gemini_loading_yandex_transcribe">Yandex: 字幕を取得中…</string>
+    <string name="revanced_gemini_models_summary">Enter one model ID per line, in fallback order. All API keys are tried for each model before moving to the next. Leave empty to use the default cascade, or use Reset to restore it</string>
+    <string name="revanced_gemini_models_title">Model cascade</string>
     <string name="revanced_gemini_status_translating">Gemini で翻訳しています…\n\n⚠️ Gemini が指示を無視したり制限に達したりすると、この手順は失敗する可能性があります。</string>
     <string name="revanced_gemini_summary_title">Gemini 動画要約</string>
     <string name="revanced_gemini_time_taken">(%d 秒かかりました)</string>
@@ -1246,6 +1258,9 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_comments_by_members_title">「メンバーからのコメント」バナーを非表示</string>
     <string name="revanced_hide_comments_carousel_filter_strings_summary">コメント欄を左右にスクロールした際のカルーセル (「質問する」、「YouTube Music で聴く」など) を非表示にします。</string>
     <string name="revanced_hide_comments_carousel_filter_strings_title">改行で区切って入力してください。</string>
+    <string name="revanced_hide_comments_carousel_filter_type_summary_off">Filter if matches.&lt;br&gt;&lt;br&gt;Enter the full carousel title to hide it</string>
+    <string name="revanced_hide_comments_carousel_filter_type_summary_on">Filter if contains.&lt;br&gt;&lt;br&gt;Enter &lt;b&gt;community&lt;/b&gt; to hide every carousel whose title contains that text. Matching is case-sensitive. Wildcards are not needed</string>
+    <string name="revanced_hide_comments_carousel_filter_type_title">Comments carousel filter type</string>
     <string name="revanced_hide_comments_carousel_title">コメント欄カルーセルのフィルターを有効化</string>
     <string name="revanced_hide_comments_carousel_user_dialog_message">"注意:
 ・カルーセルの正確な名前を入力してください (例:「質問する」、「この動画をハイプする」、「YouTube Music で聴く」など)。
@@ -2042,8 +2057,12 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_navigation_bar_animations_summary">タブを切り替える際のアニメーションを有効にします。</string>
     <string name="revanced_navigation_bar_animations_title">ナビゲーションバーのアニメーションを有効化</string>
     <string name="revanced_navigation_bar_order_drag_handle">ドラッグして並び替え</string>
+    <string name="revanced_navigation_bar_order_hide">Hide %s</string>
+    <string name="revanced_navigation_bar_order_instructions">Tap an item to show or hide it, and drag its handle to reorder. Create and Notifications share a slot. Explore is available only in supported YouTube layouts</string>
+    <string name="revanced_navigation_bar_order_show">Show %s</string>
     <string name="revanced_navigation_bar_order_summary">ナビゲーションバーにあるボタンを、表示させたい順序になるようにドラッグして並び替えてください。</string>
     <string name="revanced_navigation_bar_order_title">ナビゲーションバーの順序</string>
+    <string name="revanced_navigation_bar_visibility_instructions">Tap an item to show or hide it. Create and Notifications share a slot. Changes apply after restarting</string>
     <string name="revanced_offline_action_delete">削除</string>
     <string name="revanced_offline_action_open_youtube">YouTube で開く</string>
     <string name="revanced_offline_action_play_background">バックグラウンドで再生</string>
@@ -2950,6 +2969,8 @@ JavaScript クライアントの中では、「TV Simply」が推奨されます
     <string name="revanced_swipe_lowest_value_enable_auto_brightness_summary_off">スワイプジェスチャーで明るさを最低値にすると、明るさの自動調節が有効になります。</string>
     <string name="revanced_swipe_lowest_value_enable_auto_brightness_summary_on">スワイプジェスチャーで明るさを最低値にすると、明るさの自動調節が有効になります。</string>
     <string name="revanced_swipe_lowest_value_enable_auto_brightness_title">自動明るさ調整ジェスチャーを有効化</string>
+    <string name="revanced_swipe_navigation_summary">Swipe left or right anywhere on the screen to switch between visible navigation items, including custom tabs</string>
+    <string name="revanced_swipe_navigation_title">Swipe to switch navigation tabs</string>
     <string name="revanced_swipe_overlay_background_opacity_summary">透明度の範囲は 0 ~ 100 で、0 が透明です。</string>
     <string name="revanced_swipe_overlay_background_opacity_title">スワイプオーバーレイの背景の透明度</string>
     <string name="revanced_swipe_overlay_progress_brightness_color_summary">スワイプ中の明るさの現在値を視覚的に表示するグラフの色です。</string>
@@ -3184,4 +3205,6 @@ JavaScript クライアントの中では、「TV Simply」が推奨されます
     <string name="revanced_yandex_transcribe_subtitles_language_title">Yandex 文字起こしの言語</string>
     <string name="revanced_yandex_transcribe_subtitles_summary">Gemini の代わりに Yandex の文字起こしを使用します。Yandex はより高速で信頼性が高く、API キーは不要です。</string>
     <string name="revanced_yandex_transcribe_subtitles_title">Yandex 文字起こし</string>
+    <string name="sb_offline_segments_summary">Save SponsorBlock segments for downloaded videos</string>
+    <string name="sb_offline_segments_title">Offline segments</string>
 </resources>
