@@ -48,6 +48,7 @@ AI についてのみ議論するチャンネルや、動画の一部に AI を�
     <string name="morphe_aislist_submit_username_summary">AiSList の公開リーダーボード上で、あなたがした報告の横に表示される名前です。この欄が空欄の場合、報告の投稿はできません。</string>
     <string name="morphe_aislist_submit_username_title">報告者の名前</string>
     <string name="morphe_app_refresh_rate_default">デフォルト</string>
+    <string name="morphe_app_refresh_rate_fps">%s FPS</string>
     <string name="morphe_app_refresh_rate_title">アプリのリフレッシュレート</string>
     <string name="morphe_app_refresh_rate_type_entry_1">常時</string>
     <string name="morphe_app_refresh_rate_type_entry_2">縦画面再生時に適用</string>
@@ -151,6 +152,7 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_dearrow_vote_thumbnails">サムネイル</string>
     <string name="morphe_dearrow_vote_time_step_summary">サムネイルを送信する際に、時間を微調整するボタンの移動幅をミリ秒単位で設定します。</string>
     <string name="morphe_dearrow_vote_time_step_title">時間調整の刻み幅</string>
+    <string name="morphe_dearrow_vote_title">DeArrow</string>
     <string name="morphe_dearrow_vote_titles">タイトル</string>
     <string name="morphe_dearrow_vote_unverified">未確認</string>
     <string name="morphe_dearrow_vote_upvoted">DeArrow に投票を送信しました。</string>
@@ -297,6 +299,7 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_youtube_studio_menu_title">「YouTube Studio」を非表示</string>
     <string name="morphe_hide_youtube_works_menu_title">「YouTube の仕組み」を非表示</string>
     <string name="morphe_light_theme_custom_color_title">カスタムライトテーマの色</string>
+    <string name="morphe_light_theme_title">ライトテーマ</string>
     <string name="morphe_live_chat_translate_bold_summary">翻訳テキストを太字で表示します。</string>
     <string name="morphe_live_chat_translate_bold_title">翻訳テキストを太字で表示</string>
     <string name="morphe_live_chat_translate_color_summary">翻訳テキストの色を 16 進数のカラーコードで指定します。</string>
@@ -365,6 +368,7 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_oauth2_toast_invalid">VR ログイントークンが無効です。もう一度 VR にログインしてみてください。</string>
     <string name="morphe_oauth2_toast_reset">Android VR からログアウトしました</string>
     <string name="morphe_offline_video_quality_1440p">2K (1440p)</string>
+    <string name="morphe_offline_video_quality_2160p">4K (2160p)</string>
     <string name="morphe_open_channel_of_live_avatar_summary">ライブ配信中のチャンネルアイコンをタップした際に、ライブ配信ではなくチャンネルページを開きます。</string>
     <string name="morphe_open_channel_of_live_avatar_title">ライブ配信中のチャンネルアイコンからチャンネルを開く</string>
     <string name="morphe_open_videos_fullscreen_title">動画を全画面表示で再生</string>
@@ -547,7 +551,30 @@ YouTube Premium に加入している場合、この設定は必要ない可能�
     <string name="morphe_tablet_layout_in_player_title">プレーヤーにのみタブレットレイアウトを適用</string>
     <string name="morphe_theme_color_change_foreground_summary">設定したテーマの色をテキストやアイコンなどにも適用します。</string>
     <string name="morphe_theme_color_change_foreground_title">テーマを背景以外にも適用</string>
+    <string name="morphe_theme_entry_amoled_black">AMOLED ブラック</string>
+    <string name="morphe_theme_entry_classic_youtube">クラシック (旧 YouTube)</string>
+    <string name="morphe_theme_entry_dark_blue">Dark Blue</string>
+    <string name="morphe_theme_entry_dark_green">Dark Green</string>
+    <string name="morphe_theme_entry_dark_orange">Dark Orange</string>
+    <string name="morphe_theme_entry_dark_pink">Dark Pink</string>
+    <string name="morphe_theme_entry_dark_red">Dark Red</string>
+    <string name="morphe_theme_entry_dark_yellow">Dark Yellow</string>
+    <string name="morphe_theme_entry_light_blue">Light Blue</string>
+    <string name="morphe_theme_entry_light_green">Light Green</string>
+    <string name="morphe_theme_entry_light_orange">Light Orange</string>
+    <string name="morphe_theme_entry_light_pink">Light Pink</string>
+    <string name="morphe_theme_entry_light_red">Light Red</string>
+    <string name="morphe_theme_entry_light_yellow">Light Yellow</string>
+    <string name="morphe_theme_entry_material_you_neutral">Material You (Neutral)</string>
+    <string name="morphe_theme_entry_material_you_primary">Material You - Primary</string>
+    <string name="morphe_theme_entry_material_you_secondary">Material You - Secondary</string>
+    <string name="morphe_theme_entry_material_you_tertiary">Material You - Tertiary</string>
+    <string name="morphe_theme_entry_modern_youtube">Modern YouTube</string>
+    <string name="morphe_theme_entry_pale_blue">Pale Blue</string>
+    <string name="morphe_theme_entry_pale_green">Pale Green</string>
+    <string name="morphe_theme_entry_pale_yellow">Pale Yellow</string>
     <string name="morphe_theme_entry_patch_option">パッチオプション</string>
+    <string name="morphe_theme_entry_white">白</string>
     <string name="morphe_theme_settings_summary">アプリのテーマ、外観、ブランディングをカスタマイズできます。</string>
     <string name="morphe_theme_settings_title">テーマの設定</string>
     <string name="morphe_ungroup_notifications_summary">同じチャンネルの動画がまとめて通知される場合、動画ごとに個別の通知として表示します。</string>
@@ -603,6 +630,7 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="morphe_vot_original_audio_volume_summary">吹き替え音声を再生している際の YouTube 動画の音量です。</string>
     <string name="morphe_vot_translation_service_title">翻訳プロバイダ</string>
     <string name="morphe_vot_translation_volume_summary">動画に重ねる吹き替え音声の音量</string>
+    <string name="morphe_vot_tts_sample">変身の時間だ！</string>
     <string name="morphe_vot_tts_system">システム</string>
     <string name="morphe_vot_tts_voice_type">声の性別</string>
     <string name="morphe_vot_voice_gender_female">女性</string>
@@ -1872,8 +1900,31 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_zoom_overlay_summary_off">ズーム時のオーバーレイを非表示にします。</string>
     <string name="revanced_hide_zoom_overlay_summary_on">ズーム時のオーバーレイを非表示にします。</string>
     <string name="revanced_hide_zoom_overlay_title">ズームオーバーレイを非表示</string>
+    <string name="revanced_icon_afn_blue">Afn Blue</string>
+    <string name="revanced_icon_afn_red">Afn Red</string>
     <string name="revanced_icon_custom">カスタム</string>
     <string name="revanced_icon_default">オリジナル</string>
+    <string name="revanced_icon_mmt">MMT</string>
+    <string name="revanced_icon_mmt_blue">MMT Blue</string>
+    <string name="revanced_icon_mmt_green">MMT Green</string>
+    <string name="revanced_icon_mmt_orange">MMT Orange</string>
+    <string name="revanced_icon_mmt_pink">MMT Pink</string>
+    <string name="revanced_icon_mmt_turquoise">MMT Turquoise</string>
+    <string name="revanced_icon_mmt_yellow">MMT Yellow</string>
+    <string name="revanced_icon_revancify_blue">Revancify Blue</string>
+    <string name="revanced_icon_revancify_red">Revancify Red</string>
+    <string name="revanced_icon_revancify_yellow">Revancify Yellow</string>
+    <string name="revanced_icon_squid_game">イカゲーム</string>
+    <string name="revanced_icon_vanced_black">Vanced Black</string>
+    <string name="revanced_icon_vanced_light">Vanced Light</string>
+    <string name="revanced_icon_xisr_aurora">Xisr Aurora</string>
+    <string name="revanced_icon_xisr_evergreen">Xisr Evergreen</string>
+    <string name="revanced_icon_xisr_special">Xisr Special</string>
+    <string name="revanced_icon_xisr_white">Xisr White</string>
+    <string name="revanced_icon_xisr_winter">Xisr Winter</string>
+    <string name="revanced_icon_xisr_yellow">Xisr Yellow</string>
+    <string name="revanced_icon_youtube">YouTube</string>
+    <string name="revanced_icon_youtube_black">YouTube Black</string>
     <string name="revanced_in_app_downloader_summary_off">動画のダウンロードボタンをタップすると、内蔵ダウンローダーで動画がダウンロードされ、Movies/RVX フォルダに保存されます。\n\nダウンロードするたびに画質選択画面が表示されます。</string>
     <string name="revanced_in_app_downloader_summary_on">"動画のダウンロードボタンをタップすると、内蔵ダウンローダーで動画がダウンロードされ、Movies/RVX フォルダに保存されます。
 
@@ -2337,6 +2388,7 @@ API キーの発行方法については、ここをタップしてください�
     <string name="revanced_return_youtube_username_youtube_data_api_v3_dialog_title">YouTube Data API v3 の開発者キーを発行</string>
     <string name="revanced_ryd_about">Return YouTube Dislike について</string>
     <string name="revanced_ryd_attribution_summary">低評価のデータは、Return YouTube Dislike API によって提供されています。詳細はここをタップしてください。</string>
+    <string name="revanced_ryd_attribution_title">ReturnYouTubeDislike.com</string>
     <string name="revanced_ryd_compact_layout_summary_off">[高評価] ボタンをコンパクトに表示します。</string>
     <string name="revanced_ryd_compact_layout_summary_on">[高評価] ボタンをコンパクトに表示します。</string>
     <string name="revanced_ryd_compact_layout_title">コンパクトな高評価ボタン</string>
@@ -2809,6 +2861,7 @@ Cookie の使用は万能薬ではありません。
     <string name="revanced_spoof_streaming_data_sign_in_android_vr_toast_failed">認証トークンを発行できませんでした。</string>
     <string name="revanced_spoof_streaming_data_sign_in_android_vr_toast_failed_suggestion">[リセット] をタップして再試行してください。</string>
     <string name="revanced_spoof_streaming_data_sign_in_android_vr_toast_reset">認証トークンとアクティベーションコードをリセットします。</string>
+    <string name="revanced_spoof_streaming_data_type_entry_android_creator">Android Creator</string>
     <string name="revanced_spoof_streaming_data_use_js_bypass_fake_buffering_dialog_message">"JavaScript クライアントで動画の再生開始が遅れる理由の 1 つは、YouTube の新しい広告ブロック対策によるものです。
 
 動画広告がブロックされると、GVS (Google Video Server) は広告の継続時間に比例した偽のバッファリングを生成します (A/B テスト)。
@@ -3048,6 +3101,7 @@ JavaScript クライアントの中では、「TV Simply」が推奨されます
     <string name="revanced_webview_intent_clear_cookies_on_startup">起動時に Cookie を消去</string>
     <string name="revanced_webview_intent_use_desktop_user_agent">Desktop User-Agent を使用</string>
     <string name="revanced_webview_summary">Cookie を取得するには WebView を開きます。</string>
+    <string name="revanced_webview_title">WebView</string>
     <string name="revanced_webview_toast_copy_success">「%s」をクリップボードにコピーしました</string>
     <string name="revanced_webview_toast_empty">「%s」は空です。</string>
     <string name="revanced_webview_toast_no_network">ネットワーク接続を確認してください。</string>
