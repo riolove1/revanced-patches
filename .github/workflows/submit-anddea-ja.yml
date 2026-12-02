@@ -1,0 +1,282 @@
+name: Submit anddea Japanese translations
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Create or update pull request'
+        type: boolean
+        default: false
+  schedule:
+    - cron: '47 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: submit-anddea-ja
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.repository == 'riolove1/revanced-patches' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    env:
+      UPSTREAM: anddea/revanced-patches
+      PR_BRANCH: pr-anddea-ja
+      SOURCE: patches/src/main/resources/youtube/settings/host/values/strings.xml
+      JA: patches/src/main/resources/youtube/translations/ja-rJP/strings.xml
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Prepare Japanese translations
+        id: prepare
+        run: |
+          if [ -z "$(git ls-remote --heads origin l10n_crowdin-anddea)" ]; then
+            echo "No Crowdin output yet."
+            exit 0
+          fi
+
+          git fetch --no-tags https://github.com/$UPSTREAM.git dev
+          BASE=$(git rev-parse FETCH_HEAD)
+
+          git fetch origin \
+            +refs/heads/crowdin-anddea:refs/remotes/origin/crowdin-anddea \
+            +refs/heads/l10n_crowdin-anddea:refs/remotes/origin/l10n_crowdin-anddea
+
+          git show "$BASE:$SOURCE" > en.xml
+          git show "origin/l10n_crowdin-anddea:$SOURCE" > crowdin-en.xml
+
+          if ! cmp -s en.xml crowdin-en.xml; then
+            echo "Waiting for Crowdin source synchronization."
+            exit 0
+          fi
+
+          git show "$BASE:$JA" > upstream-ja.xml
+          git show "origin/crowdin-anddea:$JA" > original-ja.xml
+          git show "origin/l10n_crowdin-anddea:$JA" > crowdin-ja.xml
+
+          python3 <<'PY'
+          import re
+          from collections import Counter
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          pattern = re.compile(
+              rb'<string(?=[\s/>])[^>]*?(?:/>|>.*?</string\s*>)',
+              re.S
+          )
+
+          def load(path):
+              data = Path(path).read_bytes()
+              root = ET.fromstring(data)
+              assert root.tag == "resources"
+              nodes = {}
+
+              for node in root.findall("string"):
+                  key = node.attrib["name"]
+                  if key in nodes:
+                      raise ValueError(f"Duplicate key: {key}")
+                  nodes[key] = node
+
+              return data, nodes
+
+          def signature(node):
+              if node is None:
+                  return None
+              return (
+                  node.tag,
+                  tuple(sorted(node.attrib.items())),
+                  node.text or "",
+                  tuple((signature(c), c.tail or "") for c in node)
+              )
+
+          def text(node):
+              return "".join(node.itertext())
+
+          def blocks(data, nodes):
+              result = {}
+              for match in pattern.finditer(data):
+                  node = ET.fromstring(match.group())
+                  key = node.attrib["name"]
+                  assert key not in result
+                  assert signature(node) == signature(nodes[key])
+                  result[key] = match
+              assert result.keys() == nodes.keys()
+              return result
+
+          def placeholders(value):
+              return Counter(
+                  x for x in re.findall(
+                      r'%%|%(?:\d+\$)?[sdf]', value
+                  ) if x != "%%"
+              )
+
+          _, en = load("en.xml")
+          _, original = load("original-ja.xml")
+          upstream_data, upstream = load("upstream-ja.xml")
+          crowdin_data, crowdin = load("crowdin-ja.xml")
+
+          upstream_blocks = blocks(upstream_data, upstream)
+          crowdin_blocks = blocks(crowdin_data, crowdin)
+
+          edits = []
+          additions = []
+
+          for key, node in crowdin.items():
+              if key not in en:
+                  continue
+
+              if en[key].get("translatable") == "false":
+                  continue
+
+              old = original.get(key)
+              current = upstream.get(key)
+
+              if signature(node) == signature(old):
+                  continue
+
+              if signature(node) == signature(current):
+                  continue
+
+              if signature(current) != signature(old):
+                  print(f"Skipped upstream conflict: {key}")
+                  continue
+
+              value = text(node)
+
+              if not value.strip() or value == text(en[key]):
+                  continue
+
+              if placeholders(value) != placeholders(text(en[key])):
+                  print(f"Skipped placeholder mismatch: {key}")
+                  continue
+
+              replacement = crowdin_blocks[key].group()
+
+              if key in upstream_blocks:
+                  match = upstream_blocks[key]
+                  edits.append(
+                      (match.start(), match.end(), replacement)
+                  )
+              else:
+                  additions.append(replacement)
+
+              print(f"Updated: {key}")
+
+          if additions:
+              end = upstream_data.rfind(b"</resources>")
+              assert end >= 0
+              extra = b"".join(
+                  b"    " + item + b"\n" for item in additions
+              )
+              edits.append((end, end, extra))
+
+          for start, end, replacement in sorted(edits, reverse=True):
+              upstream_data = (
+                  upstream_data[:start]
+                  + replacement
+                  + upstream_data[end:]
+              )
+
+          ET.fromstring(upstream_data)
+          Path("result-ja.xml").write_bytes(upstream_data)
+          print("XML validation passed.")
+          PY
+
+          if cmp -s upstream-ja.xml result-ja.xml; then
+            echo "No translation changes."
+            exit 0
+          fi
+
+          echo "base=$BASE" >> "$GITHUB_OUTPUT"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+          diff -u upstream-ja.xml result-ja.xml || true
+
+      - name: Create or update pull request
+        if: steps.prepare.outputs.changed == 'true' && (github.event_name == 'schedule' || inputs.publish)
+        env:
+          GH_TOKEN: ${{ secrets.PR_TOKEN }}
+          BASE: ${{ steps.prepare.outputs.base }}
+        run: |
+          OTHER_PRS=$(gh api --paginate -X GET \
+            "repos/$UPSTREAM/pulls" \
+            -f state=open -f base=dev -f per_page=100 \
+            --jq '.[] | select(.head.repo.full_name == "riolove1/revanced-patches" and .head.ref != "pr-anddea-ja") | .number')
+
+          if [ -n "$OTHER_PRS" ]; then
+            echo "Another pull request is already open: $OTHER_PRS"
+            exit 0
+          fi
+
+          STATE=$(gh api -X GET "repos/$UPSTREAM/pulls" \
+            -f state=all -f base=dev \
+            -f head="riolove1:$PR_BRANCH" \
+            -f sort=created -f direction=desc \
+            --jq '.[0] | if . == null then "none" elif .state == "open" then "open" elif .merged_at != null then "merged" else "closed" end')
+
+          if [ "$STATE" = "closed" ]; then
+            echo "Previous PR was closed without merging."
+            exit 0
+          fi
+
+          OLD=$(git ls-remote --heads origin \
+            "refs/heads/$PR_BRANCH" | cut -f1)
+
+          if [ -n "$OLD" ]; then
+            git fetch origin "refs/heads/$PR_BRANCH"
+            OLD=$(git rev-parse FETCH_HEAD)
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git read-tree "$BASE"
+          BLOB=$(git hash-object -w result-ja.xml)
+          git update-index --cacheinfo "100644,$BLOB,$JA"
+          TREE=$(git write-tree)
+
+          MESSAGE='chore(YouTube - Translations): Update Japanese'
+
+          if [ -n "$OLD" ] && [ "$STATE" != "merged" ]; then
+            if git merge-base --is-ancestor "$BASE" "$OLD"; then
+              if [ "$(git rev-parse "$OLD^{tree}")" = "$TREE" ]; then
+                HEAD_SHA="$OLD"
+              else
+                HEAD_SHA=$(git commit-tree "$TREE" -p "$OLD" -m "$MESSAGE")
+              fi
+            else
+              HEAD_SHA=$(git commit-tree "$TREE" -p "$OLD" -p "$BASE" -m "$MESSAGE")
+            fi
+          else
+            HEAD_SHA=$(git commit-tree "$TREE" -p "$BASE" -m "$MESSAGE")
+          fi
+
+          test "$(git diff --name-only "$BASE" "$HEAD_SHA")" = "$JA"
+
+          if [ "$HEAD_SHA" != "$OLD" ]; then
+            if [ "$STATE" = "merged" ] && [ -n "$OLD" ]; then
+              git push --force-with-lease="refs/heads/$PR_BRANCH:$OLD" \
+                origin "$HEAD_SHA:refs/heads/$PR_BRANCH"
+            else
+              git push origin "$HEAD_SHA:refs/heads/$PR_BRANCH"
+            fi
+          fi
+
+          if [ "$STATE" = "open" ]; then
+            echo "Existing pull request updated."
+            exit 0
+          fi
+
+          gh pr create \
+            --repo "$UPSTREAM" \
+            --base dev \
+            --head "riolove1:$PR_BRANCH" \
+            --title "$MESSAGE" \
+            --body "Updated Japanese translations for YouTube via Crowdin. This pull request is synchronized automatically."
