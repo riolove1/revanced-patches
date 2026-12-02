@@ -1,0 +1,50 @@
+name: Sync anddea source strings
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-anddea-source
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'riolove1/revanced-patches'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Crowdin branch
+        uses: actions/checkout@v6
+        with:
+          ref: crowdin-anddea
+
+      - name: Download upstream strings
+        run: |
+          SOURCE="patches/src/main/resources/youtube/settings/host/values/strings.xml"
+
+          curl -fsSL --retry 3 \
+            "https://raw.githubusercontent.com/anddea/revanced-patches/dev/$SOURCE" \
+            -o "$SOURCE"
+
+          python3 -c 'import sys; import xml.etree.ElementTree as ET; assert ET.parse(sys.argv[1]).getroot().tag == "resources"' "$SOURCE"
+
+      - name: Commit and push
+        run: |
+          SOURCE="patches/src/main/resources/youtube/settings/host/values/strings.xml"
+
+          if git diff --quiet -- "$SOURCE"; then
+            echo "No changes found."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add "$SOURCE"
+          git commit -m "chore: Sync upstream YouTube source strings"
+          git push origin HEAD:crowdin-anddea
