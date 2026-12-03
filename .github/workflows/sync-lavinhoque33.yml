@@ -1,0 +1,56 @@
+name: Sync lavinhoque33 source strings
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lavinhoque33-ja-automation
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'riolove1/revanced-patches' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      SOURCE: patches/src/main/resources/youtube/settings/host/values/strings.xml
+      SYNC_BRANCH: japanese-lavinhoque33
+    steps:
+      - name: Checkout Crowdin source branch
+        uses: actions/checkout@v6
+        with:
+          ref: japanese-lavinhoque33
+
+      - name: Download and validate upstream source
+        shell: bash
+        run: |
+          curl -fsSL --retry 3 \
+            "https://raw.githubusercontent.com/lavinhoque33/revanced-patches/rvx-latest/$SOURCE" \
+            -o "$RUNNER_TEMP/lavinhoque33-source.xml"
+          python3 - "$RUNNER_TEMP/lavinhoque33-source.xml" <<'PY'
+          import sys
+          import xml.etree.ElementTree as ET
+          root = ET.parse(sys.argv[1]).getroot()
+          assert root.tag == 'resources'
+          keys = [n.attrib['name'] for n in root.findall('string')]
+          assert keys and len(keys) == len(set(keys)), 'Empty or duplicate strings'
+          print(f'Validated {len(keys)} source strings')
+          PY
+          cp "$RUNNER_TEMP/lavinhoque33-source.xml" "$SOURCE"
+
+      - name: Commit and push source only
+        shell: bash
+        run: |
+          if git diff --quiet -- "$SOURCE"; then
+            echo 'No source changes.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$SOURCE"
+          git commit -m 'chore: Sync lavinhoque33 YouTube source strings'
+          git push origin "HEAD:refs/heads/$SYNC_BRANCH"
