@@ -3146,4 +3146,5 @@ JavaScript クライアントの中では、「TV Simply」が推奨されます
     <string name="revanced_yandex_transcribe_subtitles_language_title">Yandex 文字起こしの言語</string>
     <string name="revanced_yandex_transcribe_subtitles_summary">Gemini の代わりに Yandex の文字起こしを使用します。Yandex はより高速で信頼性が高く、API キーは不要です。</string>
     <string name="revanced_yandex_transcribe_subtitles_title">Yandex 文字起こし</string>
+    <string name="morphe_ghost_play_channels_no_recent_videos">最近の動画が見つかりませんでした。タップして再試行してください。</string>
 </resources>
