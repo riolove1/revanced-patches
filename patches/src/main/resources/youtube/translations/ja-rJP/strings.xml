@@ -1703,6 +1703,7 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_play_pause_button_background_summary_off">再生/一時停止ボタンの背景を非表示にします。</string>
     <string name="revanced_hide_shorts_play_pause_button_background_summary_on">再生/一時停止ボタンの背景を非表示にします。</string>
     <string name="revanced_hide_shorts_play_pause_button_background_title">ボタンの背景を非表示</string>
+    <string name="revanced_shorts_play_pause_button_background_opacity_summary">ショート動画をタップしたときに表示される再生/一時停止アイコンの背後にある暗い円形の背景の不透明度を調整します。60% に設定すると元の不透明度になります。背景が非表示の場合は適用されません。</string>
     <string name="revanced_hide_shorts_save_music_button_summary_off">楽曲の [保存] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_save_music_button_summary_on">楽曲の [保存] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_save_music_button_title">[保存] ボタンを非表示</string>
@@ -2195,6 +2196,7 @@ API キーを取得するには、ここをタップしてください。"</stri
     <string name="revanced_preference_category_patch_information">パッチ情報</string>
     <string name="revanced_preference_category_playback_speed">再生速度</string>
     <string name="revanced_preference_category_quick_actions">クイックアクション</string>
+    <string name="revanced_preference_category_shorts_menu_items">メニュー項目</string>
     <string name="revanced_preference_category_shorts_shelf">ショート動画欄</string>
     <string name="revanced_preference_category_suggested_actions">推奨されるアクション</string>
     <string name="revanced_preference_category_video_quality">画質</string>
