@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="morphe_glass_snackbars_title">ガラス風のスナックバーを有効化</string>
+    <string name="morphe_glass_snackbars_summary">「後で見るに保存しました」などのスナックバーを、アプリのテーマカラーに合わせたすりガラス風のデザインで表示します。</string>
     <string name="accessibility_settings_edu_opt_in_text">動画プレーヤーのユーザー補助コントロールを有効にしますか？</string>
     <string name="accessibility_settings_edu_opt_out_text">ユーザー補助サービスが有効になっているため、操作方法が変わります。</string>
     <string name="gms_core_dialog_continue_text">続行</string>
@@ -243,6 +245,12 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_auto_dubbed_label_title">「オートダビング版」ラベルを非表示</string>
     <string name="morphe_hide_channel_buttons_summary">検索結果のチャンネルプロフィールから、[チャンネル登録]、[チャンネルを見る]、[コミュニティ]、[YouTube Music] などのボタンを非表示にします。</string>
     <string name="morphe_hide_channel_buttons_title">チャンネル内のボタンを非表示</string>
+    <string name="morphe_hide_comments_gif_button_summary_off">コメント入力欄の [GIF] ボタンを非表示にします。</string>
+    <string name="morphe_hide_comments_gif_button_summary_on">コメント入力欄の [GIF] ボタンを非表示にします。</string>
+    <string name="morphe_hide_comments_gif_button_title">[GIF] ボタンを非表示</string>
+    <string name="morphe_hide_comments_gifs_and_images_summary_off">コメントや返信に含まれる GIF と画像を非表示にします。</string>
+    <string name="morphe_hide_comments_gifs_and_images_summary_on">コメントや返信に含まれる GIF と画像を非表示にします。</string>
+    <string name="morphe_hide_comments_gifs_and_images_title">コメント内の GIF と画像を非表示</string>
     <string name="morphe_hide_courses_menu_title">「コース」を非表示</string>
     <string name="morphe_hide_explore_button_title">[探索] ボタンを非表示</string>
     <string name="morphe_hide_fashion_menu_title">「ファッションと美容」を非表示</string>
@@ -253,6 +261,12 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_invite_to_message_card_summary">通知タブのメッセージセクションに表示される招待カードを非表示にします。</string>
     <string name="morphe_hide_invite_to_message_card_title">「他のユーザーをメッセージに招待」カードを非表示</string>
     <string name="morphe_hide_learning_menu_title">「学び」を非表示</string>
+    <string name="morphe_hide_live_chat_gift_animation_and_cards_summary_off">ライブチャットのギフトのアニメーションとカードを非表示にします。</string>
+    <string name="morphe_hide_live_chat_gift_animation_and_cards_summary_on">ライブチャットのギフトのアニメーションとカードを非表示にします。</string>
+    <string name="morphe_hide_live_chat_gift_animation_and_cards_title">ギフトのアニメーションとカードを非表示</string>
+    <string name="morphe_hide_live_chat_gift_button_summary_off">ライブチャットから [ギフト] ボタンを非表示にします。</string>
+    <string name="morphe_hide_live_chat_gift_button_summary_on">ライブチャットから [ギフト] ボタンを非表示にします。</string>
+    <string name="morphe_hide_live_chat_gift_button_title">[ギフト] ボタンを非表示</string>
     <string name="morphe_hide_live_menu_title">「ライブ」を非表示</string>
     <string name="morphe_hide_live_streams_summary">ホームフィードと検索結果から現在ライブ配信中の動画を非表示にします。</string>
     <string name="morphe_hide_live_streams_title">ライブ配信を非表示</string>
@@ -1673,6 +1687,8 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_comments_panel_summary_off">コメントパネルを非表示にします。</string>
     <string name="revanced_hide_shorts_comments_panel_summary_on">コメントパネルを非表示にします。</string>
     <string name="revanced_hide_shorts_comments_panel_title">コメントパネルを非表示</string>
+    <string name="revanced_shorts_ambient_mode_title">ショート動画でのアンビエントモード</string>
+    <string name="revanced_shorts_ambient_mode_summary">横長の動画など、画面全体に収まらないショート動画の周囲の余白を、動画の色に合わせた柔らかな光のエフェクトで埋めます。ショート動画の再生中はバッテリーの消費量が増加します。設定変更後に開いたショート動画から適用されます。</string>
     <string name="revanced_hide_shorts_floating_button_summary_off">[このサウンドを使用する] のようなフローティングボタンを、[ショート] タブから非表示にします。</string>
     <string name="revanced_hide_shorts_floating_button_summary_on">[このサウンドを使用する] のようなフローティングボタンを、[ショート] タブから非表示にします。</string>
     <string name="revanced_hide_shorts_floating_button_title">フローティングボタンを非表示</string>
@@ -1682,6 +1698,9 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_hashtag_button_summary_off">ハッシュタグ ボタンは表示されます</string>
     <string name="revanced_hide_shorts_hashtag_button_summary_on">ハッシュタグ ボタンは表示されません</string>
     <string name="revanced_hide_shorts_hashtag_button_title">ハッシュタグ ボタンを非表示</string>
+    <string name="revanced_hide_shorts_lens_button_summary_off">ショート動画を一時停止したときに表示される [レンズ] ボタンを非表示にします。</string>
+    <string name="revanced_hide_shorts_lens_button_summary_on">ショート動画を一時停止した際に表示される [レンズ] ボタンを非表示にします。</string>
+    <string name="revanced_hide_shorts_lens_button_title">[レンズ] ボタンを非表示</string>
     <string name="revanced_hide_shorts_live_header_summary_off">縦型のライブ配信のプレーヤー内で上部に表示されるチャンネル名などを非表示にします。\n\nヘッダーの戻るボタンは非表示になりません。</string>
     <string name="revanced_hide_shorts_live_header_summary_on">縦型のライブ配信のプレーヤー内で上部に表示されるチャンネル名などを非表示にします。\n\nヘッダーの戻るボタンは非表示になりません。</string>
     <string name="revanced_hide_shorts_live_header_title">ライブチャットのヘッダーを非表示</string>
@@ -1691,6 +1710,15 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_location_button_summary_off">位置情報のボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_location_button_summary_on">位置情報のボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_location_button_title">位置情報のボタンを非表示</string>
+    <string name="revanced_hide_shorts_menu_report_summary_off">ショート動画のメニューから [報告] を非表示にします。\n\n通常の動画プレーヤーの [報告] メニューには影響しません。</string>
+    <string name="revanced_hide_shorts_menu_report_summary_on">ショート動画のメニューから [報告] を非表示にします。\n\n通常の動画プレーヤーの [報告] メニューには影響しません。</string>
+    <string name="revanced_hide_shorts_menu_report_title">[報告] を非表示</string>
+    <string name="revanced_hide_shorts_menu_send_feedback_summary_off">ショート動画のメニューから [フィードバックを送信] を非表示にします。</string>
+    <string name="revanced_hide_shorts_menu_send_feedback_summary_on">ショート動画のメニューから [フィードバックを送信] を非表示にします。</string>
+    <string name="revanced_hide_shorts_menu_send_feedback_title">[フィードバックを送信] を非表示</string>
+    <string name="revanced_hide_shorts_menu_stats_for_nerds_summary_off">ショート動画のメニューから [統計情報] を非表示にします。\n\n通常の動画プレーヤーの [統計情報] メニューには影響しません。</string>
+    <string name="revanced_hide_shorts_menu_stats_for_nerds_summary_on">ショート動画のメニューから [統計情報] を非表示にします。\n\n通常の動画プレーヤーの [統計情報] メニューには影響しません。</string>
+    <string name="revanced_hide_shorts_menu_stats_for_nerds_title">[統計情報] を非表示</string>
     <string name="revanced_hide_shorts_new_posts_button_summary_off">[新しい投稿] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_new_posts_button_summary_on">[新しい投稿] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_new_posts_button_title">「新しい投稿」ボタンを非表示</string>
@@ -1703,6 +1731,7 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_play_pause_button_background_summary_off">再生/一時停止ボタンの背景を非表示にします。</string>
     <string name="revanced_hide_shorts_play_pause_button_background_summary_on">再生/一時停止ボタンの背景を非表示にします。</string>
     <string name="revanced_hide_shorts_play_pause_button_background_title">ボタンの背景を非表示</string>
+    <string name="revanced_shorts_play_pause_button_background_opacity_title">再生/一時停止ボタンの背景の不透明度</string>
     <string name="revanced_shorts_play_pause_button_background_opacity_summary">ショート動画をタップしたときに表示される再生/一時停止アイコンの背後にある暗い円形の背景の不透明度を調整します。60% に設定すると元の不透明度になります。背景が非表示の場合は適用されません。</string>
     <string name="revanced_hide_shorts_save_music_button_summary_off">楽曲の [保存] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_save_music_button_summary_on">楽曲の [保存] ボタンを非表示にします。</string>
@@ -2489,6 +2518,10 @@ API キーの発行方法については、ここをタップしてください�
     <string name="revanced_sb_guidelines_preference_sum">ガイドラインには、新しいセグメントを作成するためのルールやヒントが記載されています。</string>
     <string name="revanced_sb_guidelines_preference_title">ガイドラインを表示</string>
     <string name="revanced_sb_new_segment_adjust">調整: セグメントの開始時刻と終了時刻をマーク</string>
+    <string name="revanced_sb_new_segment_alignment">セグメント作成時の操作ボタンの配置</string>
+    <string name="revanced_sb_new_segment_alignment_left">左</string>
+    <string name="revanced_sb_new_segment_alignment_right">右</string>
+    <string name="revanced_sb_new_segment_alignment_sum">セグメント作成時の操作ボタンをプレーヤーの左右どちらに表示するかを設定します。</string>
     <string name="revanced_sb_new_segment_choose_category">セグメントのカテゴリを選択してください</string>
     <string name="revanced_sb_new_segment_compare">セグメントを確認</string>
     <string name="revanced_sb_new_segment_confirm_content">セグメントは %1$02d:%2$02d から %3$02d:%4$02d (%5$d 分 %6$02d 秒) まで続きます。\n送信してもよろしいですか？</string>
