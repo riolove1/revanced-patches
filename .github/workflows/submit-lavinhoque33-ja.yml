@@ -323,7 +323,7 @@ jobs:
           test "$MODE" = '100644'
           git update-index --cacheinfo "$MODE,$BLOB,$JA"
           TREE=$(git write-tree)
-          MESSAGE='chore(YouTube - Translations): Update Japanese'
+          MESSAGE='chore(YouTube - Translations): Update `Japanese`'
           commit() {
             printf '%s\n\nTranslation-Upstream-Base: %s\n' "$MESSAGE" "$BASE" | git commit-tree "$TREE" "$@"
           }
