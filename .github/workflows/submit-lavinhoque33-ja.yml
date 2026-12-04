@@ -44,6 +44,7 @@ jobs:
         run: |
           WORK="$RUNNER_TEMP/lavinhoque33-ja"
           mkdir -p "$WORK"
+
           if [ -z "$(git ls-remote --heads origin "refs/heads/$L10N_BRANCH")" ]; then
             echo 'No Crowdin output yet.'
             exit 0
@@ -51,42 +52,46 @@ jobs:
 
           git fetch --no-tags "https://github.com/$UPSTREAM.git" "$UPSTREAM_BRANCH"
           BASE=$(git rev-parse FETCH_HEAD)
+
           git fetch origin \
             "+refs/heads/$SYNC_BRANCH:refs/remotes/origin/$SYNC_BRANCH" \
             "+refs/heads/$L10N_BRANCH:refs/remotes/origin/$L10N_BRANCH"
+
           git show "$BASE:$SOURCE" > "$WORK/en.xml"
           git show "origin/$SYNC_BRANCH:$SOURCE" > "$WORK/sync-en.xml"
           git show "origin/$L10N_BRANCH:$SOURCE" > "$WORK/crowdin-en.xml"
-          if ! cmp -s "$WORK/en.xml" "$WORK/sync-en.xml" || \
-             ! cmp -s "$WORK/en.xml" "$WORK/crowdin-en.xml"; then
-            echo 'Waiting for Crowdin source synchronization.'
-            exit 0
-          fi
+
           git show "$BASE:$JA" > "$WORK/upstream-ja.xml"
           git show "origin/$SYNC_BRANCH:$JA" > "$WORK/original-ja.xml"
           git show "origin/$L10N_BRANCH:$JA" > "$WORK/crowdin-ja.xml"
 
-          # Learn only the keys changed by previously merged automation PRs.
-          # This permits later revisions to our own accepted translations
-          # without treating unrelated upstream edits as our own work.
           test -n "$GH_TOKEN" || { echo 'PR_TOKEN is missing.'; exit 1; }
+
           gh api --paginate --slurp -X GET "repos/$UPSTREAM/pulls" \
             -f state=all -f base="$UPSTREAM_BRANCH" \
             -f head="riolove1:$PR_BRANCH" -f per_page=100 > "$WORK/prs.json"
+
           jq -r 'flatten | map(select(.merged_at != null)) | sort_by(.merged_at)[] | [.number,.head.sha] | @tsv' \
             "$WORK/prs.json" > "$WORK/merged.tsv"
+
           while IFS=$'\t' read -r NUMBER SHA; do
             [ -n "$NUMBER" ] || continue
+
             if ! git cat-file -e "$SHA^{commit}" 2>/dev/null; then
               git fetch --no-tags "https://github.com/$UPSTREAM.git" "refs/pull/$NUMBER/head"
             fi
+
             git cat-file -e "$SHA^{commit}"
+
             PREV_BASE=$(git show -s --format=%B "$SHA" | git interpret-trailers --parse | sed -n 's/^Translation-Upstream-Base: //p' | tail -n 1)
+
             if [[ ! "$PREV_BASE" =~ ^[0-9a-f]{40}$ ]]; then
               echo "Cannot verify automation baseline for merged PR #$NUMBER. Review manually."
               exit 1
             fi
+
             git merge-base --is-ancestor "$PREV_BASE" "$SHA"
+
             git show "$PREV_BASE:$JA" > "$WORK/merged-$NUMBER-base.xml"
             git show "$SHA:$JA" > "$WORK/merged-$NUMBER-head.xml"
           done < "$WORK/merged.tsv"
@@ -117,76 +122,138 @@ jobs:
           def load(name):
               data = (work / name).read_bytes()
               root = ET.fromstring(data)
+
               if root.tag != 'resources':
                   raise ValueError(f'Invalid Android XML: {name}')
+
               nodes = {}
+
               for n in root.findall('string'):
                   key = n.attrib['name']
                   if key in nodes:
                       raise ValueError(f'Duplicate key: {key} in {name}')
                   nodes[key] = n
 
-              # XML parser byte offsets preserve unrelated upstream formatting,
-              # including comments and multiline strings.
               parser = expat.ParserCreate()
               stack = []
               blocks = {}
               root_end = None
+
               def start(tag, attrs):
                   offset = parser.CurrentByteIndex
+
                   if len(stack) == 1 and tag == 'string':
                       end = tag_end(data, offset)
                       stack.append((tag, attrs['name'], offset, end))
                   else:
                       stack.append((tag, None, None, None))
+
               def end(tag):
                   nonlocal root_end
                   _, key, begin, opening_end = stack.pop()
+
                   if key is not None:
                       if data[begin:opening_end].rstrip().endswith(b'/>'):
                           finish = opening_end
                       else:
                           finish = tag_end(data, parser.CurrentByteIndex)
+
                       blocks[key] = (begin, finish, data[begin:finish])
+
                   if not stack:
                       root_end = parser.CurrentByteIndex
+
               parser.StartElementHandler = start
               parser.EndElementHandler = end
               parser.Parse(data, True)
+
               assert nodes.keys() == blocks.keys()
+
               return data, nodes, blocks, root_end
 
           def signature(n):
               if n is None:
                   return None
-              return (n.tag, tuple(sorted(n.attrib.items())), n.text or '',
-                      tuple((signature(c), c.tail or '') for c in n))
+
+              return (
+                  n.tag,
+                  tuple(sorted(n.attrib.items())),
+                  n.text or '',
+                  tuple((signature(c), c.tail or '') for c in n)
+              )
 
           def text(n):
               return ''.join(n.itertext())
 
           def normalized(n):
               v = text(n).strip()
+
               if len(v) >= 2 and v[0] == v[-1] == '"':
                   v = v[1:-1].strip()
+
               return v
 
           def placeholders(n):
-              return Counter(x for x in re.findall(
-                  r'%%|%(?:\d+\$)?[sdf]', text(n)) if x != '%%')
+              return Counter(
+                  x for x in re.findall(
+                      r'%%|%(?:\d+\$)?[sdf]',
+                      text(n)
+                  ) if x != '%%'
+              )
+
+          def compare_source(label, reference, other):
+              missing = sorted(reference.keys() - other.keys())
+
+              changed = sorted(
+                  key for key in reference.keys() & other.keys()
+                  if signature(reference[key]) != signature(other[key])
+              )
+
+              extra = sorted(other.keys() - reference.keys())
+
+              print(
+                  f'{label}: missing={len(missing)}; '
+                  f'changed={len(changed)}; extra={len(extra)}'
+              )
+
+              if missing:
+                  print(f'{label} missing examples: {missing[:10]}')
+
+              if changed:
+                  print(f'{label} changed examples: {changed[:10]}')
+
+              return set(missing) | set(changed)
 
           _, en, _, _ = load('en.xml')
+          _, sync_en, _, _ = load('sync-en.xml')
+          _, crowdin_en, _, _ = load('crowdin-en.xml')
+
           _, original, _, _ = load('original-ja.xml')
           data, upstream, old_blocks, end = load('upstream-ja.xml')
           _, crowdin, new_blocks, _ = load('crowdin-ja.xml')
-          if not en or not upstream:
+
+          if not en or not sync_en or not crowdin_en or not upstream:
               raise ValueError('Source or upstream translation is empty')
 
+          print(f'Upstream source strings: {len(en)}')
+          print(f'Crowdin input source strings: {len(sync_en)}')
+          print(f'Crowdin output source strings: {len(crowdin_en)}')
+          print(f'Crowdin Japanese strings: {len(crowdin)}')
+
+          stale = compare_source('Crowdin input', en, sync_en)
+          stale |= compare_source('Crowdin output', en, crowdin_en)
+
+          print(f'Source keys requiring synchronization: {len(stale)}')
+          print(f'Source keys eligible for comparison: {len(en) - len(stale)}')
+
           accepted = dict(original)
+
           for line in (work / 'merged.tsv').read_text().splitlines():
               number, _ = line.split('\t')
+
               _, before, _, _ = load(f'merged-{number}-base.xml')
               _, after, _, _ = load(f'merged-{number}-head.xml')
+
               for key, node in after.items():
                   if signature(node) != signature(before.get(key)):
                       accepted[key] = node
@@ -194,67 +261,98 @@ jobs:
           edits = []
           additions = []
           counts = Counter()
+
           for key, candidate in crowdin.items():
               source = en.get(key)
+
               if source is None or source.get('translatable') == 'false':
                   continue
+
               current = upstream.get(key)
               baseline = accepted.get(key)
+
               if signature(candidate) == signature(current):
                   continue
+
               if signature(candidate) == signature(baseline):
                   continue
+
+              if key in stale:
+                  print(f'Skipped unsynchronized source: {key}')
+                  counts['source_mismatch'] += 1
+                  continue
+
               if signature(current) != signature(baseline):
                   print(f'Skipped upstream conflict: {key}')
                   counts['conflict'] += 1
                   continue
+
               value = normalized(candidate)
+
               if not value or value == normalized(source):
                   counts['empty_or_english'] += 1
                   continue
+
               if source.get('formatted') != 'false' and placeholders(candidate) != placeholders(source):
                   print(f'Skipped placeholder mismatch: {key}')
                   counts['placeholder'] += 1
                   continue
-              # Avoid introducing resource attribute changes in existing strings.
+
               if current is not None and candidate.attrib != current.attrib:
                   print(f'Skipped attribute mismatch: {key}')
                   counts['attributes'] += 1
                   continue
+
               block = new_blocks[key][2]
+
               if key in old_blocks:
                   begin, finish, _ = old_blocks[key]
                   edits.append((begin, finish, block))
                   counts['updated'] += 1
+                  print(f'Updated: {key}')
               else:
                   additions.append(block)
                   counts['added'] += 1
-              print(f'Updated: {key}')
+                  print(f'Added: {key}')
 
           if additions:
               assert end is not None and data[end:].startswith(b'</resources')
+
               eol = b'\r\n' if b'\r\n' in data else b'\n'
               extra = b''.join(b'    ' + block + eol for block in additions)
+
               if end and data[end-1:end] != b'\n':
                   extra = eol + extra
+
               edits.append((end, end, extra))
+
           for begin, finish, replacement in sorted(edits, reverse=True):
               data = data[:begin] + replacement + data[finish:]
+
           (work / 'result-ja.xml').write_bytes(data)
+
           _, result, _, _ = load('result-ja.xml')
+
           assert upstream.keys() <= result.keys(), 'Existing translation was removed'
+
           print('XML validation passed.')
-          print(f"Updated: {counts['updated']}; added: {counts['added']}; "
-                f"conflicts: {counts['conflict']}; placeholder mismatches: {counts['placeholder']}; "
-                f"attribute mismatches: {counts['attributes']}; empty/English ignored: {counts['empty_or_english']}")
+          print(f"Updated: {counts['updated']}")
+          print(f"Added: {counts['added']}")
+          print(f"Source mismatches: {counts['source_mismatch']}")
+          print(f"Conflicts: {counts['conflict']}")
+          print(f"Placeholder mismatches: {counts['placeholder']}")
+          print(f"Attribute mismatches: {counts['attributes']}")
+          print(f"Empty/English ignored: {counts['empty_or_english']}")
           PY
 
           if cmp -s "$WORK/upstream-ja.xml" "$WORK/result-ja.xml"; then
             echo 'No translation changes to submit. Review any existing PR manually if needed.'
             exit 0
           fi
+
           echo "base=$BASE" >> "$GITHUB_OUTPUT"
           echo 'changed=true' >> "$GITHUB_OUTPUT"
+
           diff -u "$WORK/upstream-ja.xml" "$WORK/result-ja.xml" || test "$?" -eq 1
 
       - name: Create or update pull request
@@ -263,52 +361,69 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.PR_TOKEN }}
           BASE: ${{ steps.prepare.outputs.base }}
+
         run: |
           WORK="$RUNNER_TEMP/lavinhoque33-ja"
+
           OTHER_PRS=$(gh api --paginate -X GET "repos/$UPSTREAM/pulls" \
             -f state=open -f base="$UPSTREAM_BRANCH" -f per_page=100 \
             --jq '.[] | select(.head.repo.full_name == "riolove1/revanced-patches" and .head.ref != "pr-lavinhoque33-ja") | .number')
+
           if [ -n "$OTHER_PRS" ]; then
             echo "Another pull request is already open: $OTHER_PRS"
             exit 0
           fi
+
           gh api --paginate --slurp -X GET "repos/$UPSTREAM/pulls" \
             -f state=all -f base="$UPSTREAM_BRANCH" \
             -f head="riolove1:$PR_BRANCH" -f per_page=100 > "$WORK/current-prs.json"
+
           STATE=$(jq -r 'flatten | sort_by(.number) | last | if . == null then "none" elif .state == "open" then "open" elif .merged_at != null then "merged" else "closed" end' "$WORK/current-prs.json")
+
           if [ "$STATE" = 'closed' ]; then
             echo 'Previous automation PR was closed without merging; manual review required.'
             exit 0
           fi
+
           LATEST=$(git ls-remote "https://github.com/$UPSTREAM.git" "refs/heads/$UPSTREAM_BRANCH" | cut -f1)
+
           if [ "$LATEST" != "$BASE" ]; then
             echo 'Upstream changed during preparation; retry on the next run.'
             exit 0
           fi
-          # Do not publish an output that was replaced during preparation.
+
           EXPECTED=$(git rev-parse "origin/$L10N_BRANCH")
           CURRENT=$(git ls-remote --heads origin "refs/heads/$L10N_BRANCH" | cut -f1)
+
           if [ "$CURRENT" != "$EXPECTED" ]; then
             echo 'Crowdin output changed during preparation; retry on the next run.'
             exit 0
           fi
+
           OLD=$(git ls-remote --heads origin "refs/heads/$PR_BRANCH" | cut -f1)
+
           if [ -n "$OLD" ]; then
             git fetch origin "refs/heads/$PR_BRANCH"
+
             [ "$(git rev-parse FETCH_HEAD)" = "$OLD" ] || { echo 'PR branch changed; retry.'; exit 1; }
+
             if ! git show -s --format=%B "$OLD" | grep -q '^Translation-Upstream-Base: [0-9a-f]\{40\}$'; then
               echo 'The PR branch contains a non-automation head; review manually.'
               exit 1
             fi
+
           elif [ "$STATE" = 'open' ]; then
             echo 'Open PR has no source branch; review manually.'
             exit 1
           fi
+
           PR_HEAD=$(jq -r 'flatten | sort_by(.number) | last | .head.sha // empty' "$WORK/current-prs.json")
+
           if [ "$STATE" = 'open' ] && [ "$PR_HEAD" != "$OLD" ]; then
             echo 'PR branch and API head disagree; retry later.'
             exit 0
           fi
+
           if [ "$STATE" = 'merged' ] && [ -n "$OLD" ] && [ "$PR_HEAD" != "$OLD" ]; then
             echo 'A new branch head exists after the previous merge; review manually.'
             exit 1
@@ -316,17 +431,25 @@ jobs:
 
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
           export GIT_INDEX_FILE="$WORK/submit.index"
+
           git read-tree "$BASE"
+
           BLOB=$(git hash-object -w "$WORK/result-ja.xml")
           MODE=$(git ls-tree "$BASE" -- "$JA" | awk '{print $1}')
+
           test "$MODE" = '100644'
+
           git update-index --cacheinfo "$MODE,$BLOB,$JA"
+
           TREE=$(git write-tree)
           MESSAGE='chore(YouTube - Translations): Update Japanese'
+
           commit() {
             printf '%s\n\nTranslation-Upstream-Base: %s\n' "$MESSAGE" "$BASE" | git commit-tree "$TREE" "$@"
           }
+
           if [ -n "$OLD" ] && [ "$STATE" != 'merged' ]; then
             if git merge-base --is-ancestor "$BASE" "$OLD"; then
               if [ "$(git rev-parse "$OLD^{tree}")" = "$TREE" ]; then
@@ -340,8 +463,10 @@ jobs:
           else
             HEAD_SHA=$(commit -p "$BASE")
           fi
+
           test "$(git diff --name-only "$BASE" "$HEAD_SHA")" = "$JA"
           test "$(git diff --name-only "$BASE...$HEAD_SHA")" = "$JA"
+
           if [ "$HEAD_SHA" != "$OLD" ]; then
             if [ "$STATE" = 'merged' ] && [ -n "$OLD" ]; then
               git push --force-with-lease="refs/heads/$PR_BRANCH:$OLD" origin "$HEAD_SHA:refs/heads/$PR_BRANCH"
@@ -349,10 +474,12 @@ jobs:
               git push origin "$HEAD_SHA:refs/heads/$PR_BRANCH"
             fi
           fi
+
           if [ "$STATE" = 'open' ]; then
             echo 'Existing pull request updated (or already current).'
             exit 0
           fi
+
           gh api -X POST "repos/$UPSTREAM/pulls" \
             -f base="$UPSTREAM_BRANCH" \
             -f head="riolove1:$PR_BRANCH" \
