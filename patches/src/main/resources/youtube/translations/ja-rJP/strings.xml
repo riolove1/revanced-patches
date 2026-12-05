@@ -2,14 +2,12 @@
 <resources>
     <string name="morphe_glass_menus_screen_title">ガラス風メニュー</string>
     <string name="morphe_glass_menus_title">ガラス風メニューを有効化</string>
-    <string name="morphe_glass_menus_summary">ウィンドウのぼかしに対応した Android 12 以降のデバイスで、すりガラス風のメニューを表示します。</string>
     <string name="morphe_glass_menus_opacity_title">ガラスの不透明度</string>
     <string name="morphe_glass_menus_blur_title">背景のぼかし具合</string>
     <string name="morphe_glass_menus_dim_title">メニューの背後の暗さ</string>
     <string name="morphe_glass_snackbars_title">ガラス風のスナックバーを有効化</string>
     <string name="morphe_glass_snackbars_summary">「後で見るに保存しました」などのスナックバーを、アプリのテーマカラーに合わせたすりガラス風のデザインで表示します。</string>
     <string name="morphe_glass_menus_video_tint_title">動画の色をメニューに反映</string>
-    <string name="morphe_glass_menus_video_tint_summary">ショート動画などの動画上に表示されるメニューに動画の色を反映し、明るい場面でもテキストを読みやすい状態に保ちます。</string>
     <string name="morphe_glass_menus_video_rate_title">動画の色の反映頻度</string>
     <string name="morphe_glass_menus_video_rate_entry_1">リアルタイム (フレームごと、バッテリー消費量が増加)</string>
     <string name="morphe_glass_menus_video_rate_entry_2">滑らか (デフォルト)</string>
@@ -68,6 +66,84 @@
     <string name="morphe_debug_feature_flags_manager_filter_blocked">ブロック済み (%s)</string>
     <string name="morphe_debug_feature_flags_manager_filter_forced">強制有効 (%s)</string>
     <string name="morphe_debug_feature_flags_manager_filter_inactive">非アクティブ (%s)</string>
+    <string name="morphe_debug_feature_flags_manager_import_export_title">エクスポートとインポート</string>
+    <string name="morphe_debug_feature_flags_manager_import_failed">機能フラグが見つかりませんでした。</string>
+    <string name="morphe_debug_feature_flags_manager_import_file_failed">ファイルを読み込めませんでした。</string>
+    <string name="morphe_debug_feature_flags_manager_import_file_success">機能フラグを読み込みました。適用するには [保存] ボタンをタップしてください。</string>
+    <string name="morphe_debug_feature_flags_manager_import_success">%s 個の機能フラグをインポートしました。</string>
+    <string name="morphe_debug_feature_flags_manager_search_hint">機能フラグを検索…</string>
+    <string name="morphe_debug_feature_flags_manager_startup_reset">        アプリを起動できなかったため、機能フラグの上書き設定をリセットしました。実行中の二分探索もキャンセルしました。    </string>
+    <string name="morphe_debug_feature_flags_manager_summary">ブール値の機能フラグを管理します。</string>
+    <string name="morphe_debug_feature_flags_manager_title">機能フラグの管理</string>
+    <string name="morphe_debug_feature_flags_manager_toast_copied">機能フラグをクリップボードにコピーしました。</string>
+    <string name="morphe_debug_feature_flags_manager_toast_no_flags">この設定を使用するには、アプリを再起動してください。</string>
+    <string name="morphe_debug_feature_flags_manager_toast_reset">機能フラグをリセットしました。</string>
+    <string name="morphe_debug_feature_flags_manager_toast_saved">機能フラグを保存しました。</string>
+    <string name="morphe_settings_export_file">ファイルにエクスポート</string>
+    <string name="morphe_settings_import_file">ファイルからインポート</string>
+    <string name="morphe_settings_save">保存</string>
+    <string name="revanced_about_app_info">アプリ情報</string>
+    <string name="revanced_about_patch_inclusion">パッチの組み込み記録</string>
+    <string name="revanced_about_patch_inclusion_summary">[組み込み済み] は、パッチの設定が記録されていることを示すものであり、パッチの適用が成功したことを示すものではありません。\n\n[記録なし] の場合、パッチが除外されたかどうかは判断できません。</string>
+    <string name="revanced_about_patch_not_recorded">記録なし</string>
+    <string name="revanced_about_actions">操作</string>
+    <string name="revanced_about_more">その他</string>
+    <string name="revanced_about_patches">RVX パッチ</string>
+    <string name="revanced_about_patched">パッチ適用日時</string>
+    <string name="revanced_about_github">GitHub</string>
+    <string name="revanced_about_report_issue">問題を報告</string>
+    <string name="revanced_about_request_feature">機能をリクエスト</string>
+    <string name="revanced_about_credits">クレジットとライセンス</string>
+    <string name="revanced_about_copy_debug">デバッグ情報をコピー</string>
+    <string name="revanced_about_copied">コピーしました。</string>
+    <string name="revanced_about_debug_format">RVX パッチ: %1$s\nアプリ: %2$s %3$s\nパッチ適用日時: %4$s\nAndroid: %5$s (SDK %6$d)\nデバイス: %7$s %8$s</string>
+    <string name="revanced_about_credits_text">        &lt;p&gt;このフォーク: &lt;a
+        href=\"https://github.com/lavinhoque33/revanced-patches\"&gt;lavinhoque33/revanced-patches&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;RVX: &lt;a
+        href=\"https://github.com/anddea/revanced-patches\"&gt;anddea/revanced-patches&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;RVX のクレジット一覧: &lt;a
+        href=\"https://github.com/anddea/revanced-patches/wiki/Credits\"&gt;anddea のクレジット&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;a href=\"https://github.com/MorpheApp/morphe-patches\"&gt;Morphe&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;a href=\"https://github.com/ReVanced/revanced-patches\"&gt;ReVanced&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;プロジェクトのライセンス: &lt;a
+        href=\"https://github.com/lavinhoque33/revanced-patches/blob/rvx-latest/LICENSE\"&gt;GNU General Public
+        License, version 3 (GPLv3)&lt;/a&gt;。
+        プロジェクトのライセンス全文と以下の追加の告知事項をご確認ください。&lt;/p&gt;
+        &lt;p&gt;NOTICE (告知事項)&lt;/p&gt;
+        &lt;p&gt;このソフトウェアには、anddea によるオリジナルの成果物が含まれています。
+        &lt;br&gt;https://github.com/anddea/revanced-patches&lt;/p&gt;
+        &lt;p&gt;Copyright (C) 2026 anddea&lt;/p&gt;
+        &lt;p&gt;=============&lt;/p&gt;
+        &lt;p&gt;microG Project Team の告知事項&lt;/p&gt;
+        &lt;p&gt;このソフトウェアの一部には、microG プロジェクトが提供するコードが組み込まれているか、
+        そのコードをもとに作成されています。&lt;br&gt;https://github.com/microg/GmsCore&lt;/p&gt;
+        &lt;p&gt;Copyright 2020 microG Project Team&lt;br&gt;Apache License, Version 2.0 に基づいて
+        ライセンスされています。&lt;/p&gt;
+        &lt;p&gt;=============&lt;/p&gt;
+        &lt;p&gt;Reseam の告知事項&lt;/p&gt;
+        &lt;p&gt;このソフトウェアの一部には、Reseam プロジェクトが提供するコードが組み込まれているか、
+        そのコードをもとに作成されています。&lt;br&gt;https://git.reseam.app/reseam/patches.&lt;/p&gt;
+        &lt;p&gt;Copyright (C) 2026 Reseam contributors&lt;br&gt;オプションの Reseam アイコンパックは、
+        GNU Affero General Public License のバージョン 3 以降に基づいて Reseam v1.1.0 のアートワークを改変したものです。
+        このライセンスは、商標法に基づく「Reseam」の名称やロゴを使用する権利を付与するものではありません。&lt;/p&gt;
+        &lt;p&gt;=============&lt;/p&gt;
+        &lt;p&gt;Morphe の告知事項&lt;/p&gt;
+        &lt;p&gt;このソフトウェアの一部には、Morphe ソフトウェアプロジェクトが提供するコードが組み込まれているか、
+        そのコードをもとに作成されています。&lt;br&gt;https://github.com/MorpheApp/morphe-patches&lt;/p&gt;
+        &lt;p&gt;=============&lt;/p&gt;
+        &lt;p&gt;GPLv3 第 7 条 b 項: ユーザーへの告知の保持&lt;/p&gt;
+        &lt;p&gt;すべての派生物 (ソースコードおよびバイナリ) には、この&lt;br&gt;NOTICE テキストを含め、
+        ソフトウェアのユーザーに提供する必要があります。&lt;/p&gt;
+        &lt;p&gt;このソフトウェアの一部は、Morphe ソフトウェアプロジェクトによって
+        &amp;quot;現状のまま&amp;quot; 提供されています。&lt;br&gt;商品性および特定の目的への適合性に関する黙示的な保証を含め、
+        &lt;br&gt;明示的または黙示的ないかなる保証も行いません。&lt;/p&gt;
+        &lt;p&gt;&lt;br&gt;GPLv3 第 7 条 c 項: 出所の虚偽表示の禁止&lt;/p&gt;
+        &lt;p&gt;本プログラムの出所を偽って表示することは禁止されています。&lt;br&gt;また、本プログラムの改変版は、
+        その出所について混同が生じないように、&lt;br&gt;オリジナルのバージョンとは異なることを合理的な方法で
+        識別し、明示する必要があります。&lt;/p&gt;
+        &lt;p&gt;&lt;br&gt;GPLv3 第 7 条 e 項: 商標権の不付与&lt;/p&gt;
+        &lt;p&gt;このライセンスは、商標法に基づき、&lt;br&gt;&amp;quot;Morphe&amp;quot; の名称、
+        または本プログラムの商号、商標、&lt;br&gt;サービスマーク、ロゴを使用する権利や許可を付与するものではありません。&lt;/p&gt;</string>
     <string name="accessibility_settings_edu_opt_in_text">動画プレーヤーのユーザー補助コントロールを有効にしますか？</string>
     <string name="accessibility_settings_edu_opt_out_text">ユーザー補助サービスが有効になっているため、操作方法が変わります。</string>
     <string name="gms_core_dialog_continue_text">続行</string>
@@ -128,6 +204,13 @@ AI についてのみ議論するチャンネルや、動画の一部に AI を�
     <string name="morphe_auto_pause_on_screen_lock_title">端末の画面ロック時に再生を一時停止</string>
     <string name="morphe_auto_translate_additional_languages_summary">自動翻訳メニューにさらに言語を追加します。</string>
     <string name="morphe_auto_translate_additional_languages_title">追加の自動翻訳言語を追加</string>
+    <string name="morphe_channel_search_failed">このチャンネル内を検索できませんでした。</string>
+    <string name="morphe_channel_search_hint">チャンネル内を検索</string>
+    <string name="morphe_channel_search_no_results">このチャンネル内に一致する動画が見つかりませんでした。</string>
+    <string name="morphe_channel_search_results">チャンネル内の検索結果</string>
+    <string name="morphe_channel_search_sort_least_viewed">視聴回数の少ない順</string>
+    <string name="morphe_channel_search_sort_longest">動画の長い順</string>
+    <string name="morphe_channel_search_sort_most_viewed">視聴回数の多い順</string>
     <string name="revanced_copy_comments_success">コメントがクリップボードにコピーされました。</string>
     <string name="revanced_copy_comments_summary">コメントを長押しするとコピーできます。</string>
     <string name="revanced_copy_comments_title">コメントをコピー</string>
@@ -330,8 +413,6 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_live_chat_gift_animation_and_cards_summary_off">ライブチャットのギフトのアニメーションとカードを非表示にします。</string>
     <string name="morphe_hide_live_chat_gift_animation_and_cards_summary_on">ライブチャットのギフトのアニメーションとカードを非表示にします。</string>
     <string name="morphe_hide_live_chat_gift_animation_and_cards_title">ギフトのアニメーションとカードを非表示</string>
-    <string name="morphe_hide_live_chat_gift_button_summary_off">ライブチャットから [ギフト] ボタンを非表示にします。</string>
-    <string name="morphe_hide_live_chat_gift_button_summary_on">ライブチャットから [ギフト] ボタンを非表示にします。</string>
     <string name="morphe_hide_live_chat_gift_button_title">[ギフト] ボタンを非表示</string>
     <string name="morphe_hide_live_menu_title">「ライブ」を非表示</string>
     <string name="morphe_hide_live_streams_summary">ホームフィードと検索結果から現在ライブ配信中の動画を非表示にします。</string>
