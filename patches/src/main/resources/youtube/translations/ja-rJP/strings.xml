@@ -343,7 +343,7 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_disable_scrolling_speed_limit_title">スクロールの速度制限を無効化</string>
     <string name="morphe_disable_system_splash_summary">静的システムスプラッシュアイコンを透明にします。</string>
     <string name="morphe_disable_system_splash_title">システムスプラッシュを無効化</string>
-    <string name="morphe_disable_toolbar_navigation_tabs_summary">YouTube が登録チャンネルボタンをホームフィード上部のタブに移動するレイアウトを有効にした場合、そのレイアウトを無効にし、下部のナビゲーションバーに登録チャンネルボタンを戻します。</string>
+    <string name="morphe_disable_toolbar_navigation_tabs_summary">YouTube が [登録チャンネル] ボタンを [ホーム] フィード上部のタブに移動するレイアウトを有効にした場合、そのレイアウトを無効にし、下部のナビゲーションバーに [登録チャンネル] ボタンを戻します。</string>
     <string name="morphe_disable_toolbar_navigation_tabs_title">ナビゲーションボタンの最上部への移動を無効化</string>
     <string name="morphe_dual_captions_enabled_title">二ヶ国語字幕</string>
     <string name="morphe_enhanced_ambient_mode_blur_summary">ビデオの横のライトをどの程度ぼかすか設定します。0に設定すると、ビデオの形状が保持されます</string>
@@ -384,8 +384,8 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_home_feed_channel_names_summary">YouTube からチャンネル名を取得できる場合、[ホーム] タブの動画のタイトルの下に、ハンドル (@) の代わりにチャンネル名を表示します。</string>
     <string name="morphe_feed_long_press_menu_summary">フィード内の動画のどこを長押ししても、フライアウトメニューが開きます。</string>
     <string name="morphe_feed_long_press_menu_title">長押しで動画のメニューを開く</string>
-    <string name="morphe_feed_watch_later_button_summary">フィード内の動画のサムネイルに「後で見る」への保存ボタンを表示します。長押しすると [再生リストに保存] メニューが開きます。</string>
-    <string name="morphe_feed_watch_later_button_title">サムネイルに「後で見る」への保存ボタンを表示</string>
+    <string name="morphe_feed_watch_later_button_summary">フィード内の動画のサムネイルに [後で見る] に保存するボタンを表示します。長押しすると [再生リストに保存] メニューが開きます。</string>
+    <string name="morphe_feed_watch_later_button_title">サムネイルに [後で見る] に保存するボタンを表示</string>
     <string name="morphe_force_animations_entry_always_off">常にオフ</string>
     <string name="morphe_force_animations_entry_always_on">常にオン</string>
     <string name="morphe_force_animations_entry_default">デフォルト</string>
@@ -426,8 +426,8 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_aislist_stats_warnlist_channels_title">「要注意リスト」に登録中のチャンネル</string>
     <string name="morphe_hide_aislist_warnlist_category_title">要注意リスト (信頼度: 中)</string>
     <string name="morphe_hide_auto_dubbed_label_title">「オートダビング版」ラベルを非表示</string>
-    <string name="morphe_hide_channel_buttons_summary">検索結果のチャンネルプロフィールから、[チャンネル登録]、[チャンネルを見る]、[コミュニティ]、[YouTube Music] などのボタンを非表示にします。</string>
-    <string name="morphe_hide_channel_buttons_title">チャンネル内のボタンを非表示</string>
+    <string name="morphe_hide_channel_buttons_summary">検索結果のチャンネルプロフィールから、[チャンネル登録]、[チャンネルを表示]、[コミュニティにアクセス]、[YouTube Music] などのボタンを非表示にします。</string>
+    <string name="morphe_hide_channel_buttons_title">検索結果のチャンネルボタンを非表示</string>
     <string name="morphe_hide_comments_gif_button_summary_off">コメント入力欄の [GIF] ボタンを非表示にします。</string>
     <string name="morphe_hide_comments_gif_button_summary_on">コメント入力欄の [GIF] ボタンを非表示にします。</string>
     <string name="morphe_hide_comments_gif_button_title">[GIF] ボタンを非表示</string>
@@ -556,7 +556,7 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_override_youtube_music_buttons_title">YouTube Music ボタンを置換</string>
     <string name="morphe_pip_button_flyout_name">ピクチャー イン ピクチャーで再生</string>
     <string name="morphe_pip_button_flyout_title">[ピクチャー イン ピクチャーで再生] を表示</string>
-    <string name="morphe_pip_button_overlay_title">ピクチャーインピクチャーボタンを表示</string>
+    <string name="morphe_pip_button_overlay_title">ピクチャー イン ピクチャー ボタンを表示</string>
     <string name="morphe_playback_buffer_size_entry_low">低</string>
     <string name="morphe_playback_buffer_size_entry_maximum">最大</string>
     <string name="morphe_playback_buffer_size_entry_medium">中</string>
@@ -614,12 +614,12 @@ YouTube Premium に加入している場合、この設定は必要ない可能�
     <string name="morphe_sanitize_sharing_links_summary_off">共有リンクから追跡パラメータを削除します。</string>
     <string name="morphe_sanitize_sharing_links_summary_on">共有リンクから追跡パラメータを削除します。</string>
     <string name="morphe_sanitize_sharing_links_title">共有リンクのクリーンアップ</string>
-    <string name="morphe_save_to_watch_later_already_exists_toast">この動画は既に「後で見る」に保存されています。</string>
-    <string name="morphe_save_to_watch_later_button_summary">タップすると、動画を「後で見る」に保存します。長押しするとキューオプションを表示します。</string>
-    <string name="morphe_save_to_watch_later_button_title">「後で見る」に保存するボタンを表示</string>
-    <string name="morphe_save_to_watch_later_error_toast">この動画を「後で見る」に保存できませんでした。</string>
+    <string name="morphe_save_to_watch_later_already_exists_toast">この動画は既に [後で見る] に保存されています。</string>
+    <string name="morphe_save_to_watch_later_button_summary">タップすると、動画を [後で見る] に保存します。長押しするとキューオプションを表示します。</string>
+    <string name="morphe_save_to_watch_later_button_title">[後で見る] に保存するボタンを表示</string>
+    <string name="morphe_save_to_watch_later_error_toast">この動画を [後で見る] に保存できませんでした。</string>
     <string name="morphe_save_to_watch_later_flyout_title">「後で見る」に保存</string>
-    <string name="morphe_save_to_watch_later_success_toast">動画を「後で見る」に保存しました。</string>
+    <string name="morphe_save_to_watch_later_success_toast">動画を [後で見る] に保存しました。</string>
     <string name="morphe_search_comments_applied">検索によるフィルタを適用するには、コメントの並び順 (フィルタ) を変更するかコメント欄を開き直してください。</string>
     <string name="morphe_search_comments_clear">消去</string>
     <string name="morphe_search_comments_cleared">検索によるフィルタを解除しました。コメントの並び順 (フィルタ) を変更するかコメント欄を開き直すと、すべてのコメントが表示されます。</string>
@@ -726,8 +726,8 @@ YouTube Premium に加入している場合、この設定は必要ない可能�
     <string name="morphe_spoof_video_streams_user_dialog_message">この設定をオフにすると、再生に問題が発生する可能性があります。</string>
     <string name="morphe_stable_caption_blocks_summary">単一言語の自動字幕を、安定して読みやすいブロックにまとめます。二ヶ国語字幕は常にブロックを使用します。一部の単語は話される前に表示される場合があります</string>
     <string name="morphe_stable_caption_blocks_title">安定した字幕ブロック</string>
-    <string name="morphe_swap_save_and_queue_actions_summary">タップするとキューオプションを表示します。長押しすると、動画を「後で見る」に保存します。</string>
-    <string name="morphe_swap_save_and_queue_actions_title">「後で見る」に保存するボタンの動作を入れ替え</string>
+    <string name="morphe_swap_save_and_queue_actions_summary">タップするとキューオプションを表示します。長押しすると、動画を [後で見る] に保存します。</string>
+    <string name="morphe_swap_save_and_queue_actions_title">[後で見る] に保存するボタンの動作を入れ替え</string>
     <string name="morphe_theme_color_change_foreground_summary">設定したテーマの色をテキストやアイコンなどにも適用します。</string>
     <string name="morphe_theme_color_change_foreground_title">テーマを背景以外にも適用</string>
     <string name="morphe_theme_entry_amoled_black">Amoled Black</string>
@@ -864,9 +864,9 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_back_button_always_exits_feed_summary_off">戻るボタンを押すと、常にフィードやアプリが終了します。</string>
     <string name="revanced_back_button_always_exits_feed_summary_on">戻るボタンを押すと、常にフィードやアプリが終了します。</string>
     <string name="revanced_back_button_always_exits_feed_title">フィードで戻るボタンを使用</string>
-    <string name="revanced_bypass_ambient_mode_restrictions_summary_off">バッテリーセーバーモードでもアンビエントモードを有効にします。</string>
-    <string name="revanced_bypass_ambient_mode_restrictions_summary_on">バッテリーセーバーモードでもアンビエントモードを有効にします。</string>
-    <string name="revanced_bypass_ambient_mode_restrictions_title">アンビエントモードの制限を回避</string>
+    <string name="revanced_bypass_ambient_mode_restrictions_summary_off">バッテリーセーバーモードでもアンビエント モードを有効にします。</string>
+    <string name="revanced_bypass_ambient_mode_restrictions_summary_on">バッテリーセーバーモードでもアンビエント モードを有効にします。</string>
+    <string name="revanced_bypass_ambient_mode_restrictions_title">アンビエント モードの制限を回避</string>
     <string name="revanced_bypass_image_region_restrictions_domain_summary">画像を取得するためのドメインです。\n注意: 「https://」のような接頭辞を付けずにドメイン名のみを入力してください。</string>
     <string name="revanced_bypass_image_region_restrictions_domain_title">代替ドメイン</string>
     <string name="revanced_bypass_image_region_restrictions_summary_off">画像表示の地域制限を回避するために yt4.ggpht.com から画像を取得します。</string>
@@ -1008,14 +1008,14 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_default_video_quality_mobile_title">モバイルデータ通信使用時のデフォルト画質 (通常の動画)</string>
     <string name="revanced_default_video_quality_wifi_shorts_title">Wi-Fi 使用時のデフォルト画質 (ショート動画)</string>
     <string name="revanced_default_video_quality_wifi_title">Wi-Fi 使用時のデフォルト画質 (通常の動画)</string>
-    <string name="revanced_disable_ambient_mode_in_fullscreen_summary">全画面表示時のアンビエントモードを無効化します。</string>
-    <string name="revanced_disable_ambient_mode_in_fullscreen_summary_off">全画面表示時のアンビエントモードを無効にします。</string>
-    <string name="revanced_disable_ambient_mode_in_fullscreen_summary_on">全画面表示時のアンビエントモードを無効にします。</string>
-    <string name="revanced_disable_ambient_mode_in_fullscreen_title">全画面表示時にアンビエントモードを無効化</string>
-    <string name="revanced_disable_ambient_mode_summary">アンビエントモードを無効にします。</string>
-    <string name="revanced_disable_ambient_mode_summary_off">アンビエントモードを無効にします。</string>
-    <string name="revanced_disable_ambient_mode_summary_on">アンビエントモードを無効にします。</string>
-    <string name="revanced_disable_ambient_mode_title">アンビエントモードを無効化</string>
+    <string name="revanced_disable_ambient_mode_in_fullscreen_summary">全画面表示時のアンビエント モードを無効化します。</string>
+    <string name="revanced_disable_ambient_mode_in_fullscreen_summary_off">全画面表示時のアンビエント モードを無効にします。</string>
+    <string name="revanced_disable_ambient_mode_in_fullscreen_summary_on">全画面表示時のアンビエント モードを無効にします。</string>
+    <string name="revanced_disable_ambient_mode_in_fullscreen_title">全画面表示時にアンビエント モードを無効化</string>
+    <string name="revanced_disable_ambient_mode_summary">アンビエント モードを無効にします。</string>
+    <string name="revanced_disable_ambient_mode_summary_off">アンビエント モードを無効にします。</string>
+    <string name="revanced_disable_ambient_mode_summary_on">アンビエント モードを無効にします。</string>
+    <string name="revanced_disable_ambient_mode_title">アンビエント モードを無効化</string>
     <string name="revanced_disable_auto_captions_summary_off">投稿者が設定している字幕の強制を無効にします。</string>
     <string name="revanced_disable_auto_captions_summary_on">投稿者が設定している字幕の強制を無効にします。</string>
     <string name="revanced_disable_auto_captions_title">字幕の強制を無効化</string>
@@ -1111,8 +1111,8 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_disable_swipe_to_exit_fullscreen_mode_summary_off">プレーヤーを下にスワイプしても全画面表示を終了しないようにします。</string>
     <string name="revanced_disable_swipe_to_exit_fullscreen_mode_summary_on">プレーヤーを下にスワイプしても全画面表示を終了しないようにします。</string>
     <string name="revanced_disable_swipe_to_exit_fullscreen_mode_title">スワイプして全画面表示を終了するのを無効化</string>
-    <string name="revanced_disable_translucent_navigation_bar_summary_off">ナビゲーションバー (ホームボタンや登録チャンネルボタンなど) を不透明にします。</string>
-    <string name="revanced_disable_translucent_navigation_bar_summary_on">ナビゲーションバー (ホームボタンや登録チャンネルボタンなど) を不透明にします。</string>
+    <string name="revanced_disable_translucent_navigation_bar_summary_off">ナビゲーションバー ([ホーム]、[登録チャンネル] などのボタン) を不透明にします。</string>
+    <string name="revanced_disable_translucent_navigation_bar_summary_on">ナビゲーションバー ([ホーム]、[登録チャンネル] などのボタン) を不透明にします。</string>
     <string name="revanced_disable_translucent_navigation_bar_title">半透明のナビゲーションバーを無効化</string>
     <string name="revanced_disable_video_description_interaction_summary">"概要欄が展開された場合、以下の操作を無効にします:
 
@@ -1171,10 +1171,10 @@ API キーは決して共有しないでください。キーにアクセスで�
 
 注意: ライブ配信では機能しません。"</string>
     <string name="revanced_enable_shorts_custom_actions_flyout_menu_title">フライアウトメニューのカスタムアクションを有効化</string>
-    <string name="revanced_enable_shorts_custom_actions_toolbar_summary_off">ツールバーでカスタムアクションを使用できるようにします。\n\nその他ボタン (⋯)を長押しするとカスタムアクションダイアログが表示されます。</string>
+    <string name="revanced_enable_shorts_custom_actions_toolbar_summary_off">ツールバーでカスタムアクションを使用できるようにします。\n\nその他アイコンを長押しするとカスタムアクションダイアログが表示されます。</string>
     <string name="revanced_enable_shorts_custom_actions_toolbar_summary_on">"ツールバーでカスタムアクションを使用できるようにします。
 
-その他ボタン (⋯)を長押しするとカスタムアクションダイアログが表示されます。"</string>
+その他アイコンを長押しするとカスタムアクションダイアログが表示されます。"</string>
     <string name="revanced_enable_shorts_custom_actions_toolbar_title">ツールバーのカスタムアクションを有効化</string>
     <string name="revanced_enable_shorts_time_stamp_summary_off">プレーヤーにタイムスタンプを表示します。\n\n注意:\n・これを有効にすると、アクションバーの下にスペースが残ります。\n・これは Google による開発段階の機能であるため、レイアウトが崩れる可能性があります。</string>
     <string name="revanced_enable_shorts_time_stamp_summary_on">"プレーヤーにタイムスタンプを表示します。
@@ -1241,16 +1241,16 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_external_downloader_package_not_found_warning">"パッケージ名「%s」のインストール済みアプリが見つかりませんでした。
 
 パッケージ名が正しいこと、アプリがインストールされていることを確認してください。"</string>
-    <string name="revanced_fix_hype_button_icon_summary_off">ハイプボタンのアイコンを修正します。</string>
-    <string name="revanced_fix_hype_button_icon_summary_on">ハイプボタンのアイコンを修正します。</string>
-    <string name="revanced_fix_hype_button_icon_title">ハイプボタンのアイコンを修正</string>
+    <string name="revanced_fix_hype_button_icon_summary_off">[ハイプ] ボタンのアイコンを修正します。</string>
+    <string name="revanced_fix_hype_button_icon_summary_on">[ハイプ] ボタンのアイコンを修正します。</string>
+    <string name="revanced_fix_hype_button_icon_title">[ハイプ] ボタンのアイコンを修正</string>
     <string name="revanced_fix_hype_button_icon_user_dialog_message">"YouTube v19.25.39 以前では、ハイプアイコンは動画アクションバーと概要欄パネルに表示されません。
 
 回避策として、「/get_watch」エンドポイントと「/next」エンドポイントでアプリのバージョンが 19.26.42 に偽装されます。
 
 この設定をオフにすると、動画アクションバーと概要欄パネルにハイプアイコンが表示されない可能性があります。
 
-注意: この設定をオフにしても ハイプボタンが非表示にならない可能性があります。"</string>
+注意: この設定をオフにしても [ハイプ] ボタンが非表示にならない可能性があります。"</string>
     <string name="revanced_fix_swipe_tap_and_hold_speed_summary_off">「動画を長押ししていない場合でも倍速再生が有効になる可能性がある」というバグを修正します。\n\n既知の問題: 全画面表示に切り替える前にスワイプオーバーレイが表示される可能性があります。</string>
     <string name="revanced_fix_swipe_tap_and_hold_speed_summary_on">"「動画を長押ししていない場合でも倍速再生が有効になる可能性がある」というバグを修正します。
 
@@ -1317,18 +1317,18 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_ai_chat_summary_summary_off">ライブのチャットから「チャットの要約」を非表示にします。</string>
     <string name="revanced_hide_ai_chat_summary_summary_on">ライブのチャットから「チャットの要約」を非表示にします。</string>
     <string name="revanced_hide_ai_chat_summary_title">「チャットの要約」を非表示</string>
-    <string name="revanced_hide_ai_comments_summary_summary_off">コメント欄からトピックボタンを非表示にします。</string>
-    <string name="revanced_hide_ai_comments_summary_summary_on">コメント欄からトピックボタンを非表示にします。</string>
-    <string name="revanced_hide_ai_comments_summary_title">トピックボタンを非表示</string>
+    <string name="revanced_hide_ai_comments_summary_summary_off">コメント欄からトピック アイコンを非表示にします。</string>
+    <string name="revanced_hide_ai_comments_summary_summary_on">コメント欄からトピック アイコンを非表示にします。</string>
+    <string name="revanced_hide_ai_comments_summary_title">トピック アイコンを非表示</string>
     <string name="revanced_hide_ai_generated_video_summary_section_summary_off">概要欄にある「AI による動画の要約」セクションを非表示にします。</string>
     <string name="revanced_hide_ai_generated_video_summary_section_summary_on">概要欄にある「AI による動画の要約」セクションを非表示にします。</string>
     <string name="revanced_hide_ai_generated_video_summary_section_title">AI 生成の要約セクションを非表示</string>
     <string name="revanced_hide_album_card_summary_off">アーティストの説明の下部に表示されるアルバムカードを非表示にします。</string>
     <string name="revanced_hide_album_card_summary_on">アーティストの説明の下部に表示されるアルバムカードを非表示にします。</string>
     <string name="revanced_hide_album_card_title">アルバムカードを非表示</string>
-    <string name="revanced_hide_ask_button_summary_off">質問ボタンを非表示にします。</string>
-    <string name="revanced_hide_ask_button_summary_on">質問ボタンを非表示にします。</string>
-    <string name="revanced_hide_ask_button_title">質問ボタンを非表示</string>
+    <string name="revanced_hide_ask_button_summary_off">[質問する] ボタンを非表示にします。</string>
+    <string name="revanced_hide_ask_button_summary_on">[質問する] ボタンを非表示にします。</string>
+    <string name="revanced_hide_ask_button_title">[質問する] ボタンを非表示</string>
     <!-- modified by lavinhoque33, 2026-10-16: Ported from Morphe, hide 'Ask Gemini' button. -->
     <string name="revanced_hide_ask_section_summary_off">「質問する」セクションを非表示にします。</string>
     <string name="revanced_hide_ask_section_summary_on">「質問する」セクションを非表示にします。</string>
@@ -1390,10 +1390,10 @@ API キーは決して共有しないでください。キーにアクセスで�
 再生リスト
 ストア"</string>
     <string name="revanced_hide_channel_tab_filter_strings_summary">[登録チャンネル] タブから非表示にする項目を入力してください (改行区切り)。</string>
-    <string name="revanced_hide_channel_tab_filter_strings_title">[チャンネル] タブのフィルター</string>
-    <string name="revanced_hide_channel_tab_summary_off">[チャンネル] タブのフィルターを有効にします。</string>
-    <string name="revanced_hide_channel_tab_summary_on">[チャンネル] タブのフィルターを有効にします。</string>
-    <string name="revanced_hide_channel_tab_title">[チャンネル] タブのフィルターを有効化</string>
+    <string name="revanced_hide_channel_tab_filter_strings_title">チャンネルページのタブのフィルタ</string>
+    <string name="revanced_hide_channel_tab_summary_off">チャンネルページのタブのフィルタを有効にします。</string>
+    <string name="revanced_hide_channel_tab_summary_on">チャンネルページのタブのフィルタを有効にします。</string>
+    <string name="revanced_hide_channel_tab_title">チャンネルページのタブのフィルタを有効化</string>
     <string name="revanced_hide_channel_watermark_summary_off">全画面表示時に右下に表示されるチャンネルの透かしを非表示にします。</string>
     <string name="revanced_hide_channel_watermark_summary_on">全画面表示時に右下に表示されるチャンネルの透かしを非表示にします。</string>
     <string name="revanced_hide_channel_watermark_title">チャンネルの透かしを非表示</string>
@@ -1403,24 +1403,24 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_chips_shelf_off">フィードに表示される似ている動画のチップ欄を非表示にします。</string>
     <string name="revanced_hide_chips_shelf_on">フィードに表示される似ている動画のチップ欄を非表示にします。</string>
     <string name="revanced_hide_chips_shelf_title">チップ欄を非表示</string>
-    <string name="revanced_hide_clip_button_summary_off">クリップボタンを非表示にします。</string>
-    <string name="revanced_hide_clip_button_summary_on">クリップボタンを非表示にします。</string>
-    <string name="revanced_hide_clip_button_title">クリップボタンを非表示</string>
+    <string name="revanced_hide_clip_button_summary_off">[クリップ] ボタンを非表示にします。</string>
+    <string name="revanced_hide_clip_button_summary_on">[クリップ] ボタンを非表示にします。</string>
+    <string name="revanced_hide_clip_button_title">[クリップ] ボタンを非表示</string>
     <string name="revanced_hide_comment_timestamp_and_emoji_buttons_summary_off">絵文字ボタンとタイムスタンプボタンを非表示にします。</string>
     <string name="revanced_hide_comment_timestamp_and_emoji_buttons_summary_on">絵文字ボタンとタイムスタンプボタンを非表示にします。</string>
     <string name="revanced_hide_comment_timestamp_and_emoji_buttons_title">タイムスタンプと絵文字ボタンを非表示</string>
-    <string name="revanced_hide_comments_button_summary_off">コメントボタンを非表示にします。</string>
-    <string name="revanced_hide_comments_button_summary_on">コメントボタンを非表示にします。</string>
-    <string name="revanced_hide_comments_button_title">コメントボタンを非表示</string>
+    <string name="revanced_hide_comments_button_summary_off">[コメント] ボタンを非表示にします。</string>
+    <string name="revanced_hide_comments_button_summary_on">[コメント] ボタンを非表示にします。</string>
+    <string name="revanced_hide_comments_button_title">[コメント] ボタンを非表示</string>
     <string name="revanced_hide_comments_by_members_summary_off">「メンバーからのコメント」バナーを非表示にします。</string>
     <string name="revanced_hide_comments_by_members_summary_on">「メンバーからのコメント」バナーを非表示にします。</string>
     <string name="revanced_hide_comments_by_members_title">「メンバーからのコメント」バナーを非表示</string>
     <string name="revanced_hide_comments_carousel_filter_strings_summary">コメント欄を左右にスクロールした際のカルーセル (「質問する」、「YouTube Music で聴く」など) を非表示にします。</string>
     <string name="revanced_hide_comments_carousel_filter_strings_title">改行で区切って入力してください。</string>
     <string name="revanced_hide_comments_carousel_title">コメント欄カルーセルのフィルターを有効化</string>
-    <string name="revanced_hide_comments_create_a_short_button_summary_off">コメント欄から [ショートを作成] ボタンを非表示にします。</string>
-    <string name="revanced_hide_comments_create_a_short_button_summary_on">コメント欄から [ショートを作成] ボタンを非表示にします。</string>
-    <string name="revanced_hide_comments_create_a_short_button_title">[ショートを作成] ボタンを非表示</string>
+    <string name="revanced_hide_comments_create_a_short_button_summary_off">コメント欄のショート動画の作成ボタンを非表示にします。</string>
+    <string name="revanced_hide_comments_create_a_short_button_summary_on">コメント欄のショート動画の作成ボタンを非表示にします。</string>
+    <string name="revanced_hide_comments_create_a_short_button_title">ショート動画の作成ボタンを非表示</string>
     <string name="revanced_hide_comments_highlighted_search_links_summary_off">コメント欄の強調表示された検索リンク (虫眼鏡マークが付いている水色の文字) を非表示にします。\n\n注意: デフォルトのテキストスタイルを持たない強調表示された検索リンクの一部は非表示にならない場合があります。</string>
     <string name="revanced_hide_comments_highlighted_search_links_summary_on">"コメント欄の強調表示された検索リンク (虫眼鏡マークが付いている水色の文字) を非表示にします。
 
@@ -1435,12 +1435,12 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_comments_section_summary_off">コメントセクションを非表示にします。</string>
     <string name="revanced_hide_comments_section_summary_on">コメントセクションを非表示にします。</string>
     <string name="revanced_hide_comments_section_title">コメントセクションを非表示</string>
-    <string name="revanced_hide_comments_thanks_button_summary_off">Super Thanks ボタンを非表示にします。</string>
-    <string name="revanced_hide_comments_thanks_button_summary_on">Super Thanks ボタンを非表示にします。</string>
-    <string name="revanced_hide_comments_thanks_button_title">Super Thanks ボタンを非表示</string>
-    <string name="revanced_hide_community_button_summary_off">コミュニティボタンを非表示にします。</string>
-    <string name="revanced_hide_community_button_summary_on">コミュニティボタンを非表示にします。</string>
-    <string name="revanced_hide_community_button_title">コミュニティボタンを非表示</string>
+    <string name="revanced_hide_comments_thanks_button_summary_off">[Super Thanks] ボタンを非表示にします。</string>
+    <string name="revanced_hide_comments_thanks_button_summary_on">[Super Thanks] ボタンを非表示にします。</string>
+    <string name="revanced_hide_comments_thanks_button_title">[Super Thanks] ボタンを非表示</string>
+    <string name="revanced_hide_community_button_summary_off">チャンネルページの [コミュニティにアクセス] ボタンを非表示にします。</string>
+    <string name="revanced_hide_community_button_summary_on">チャンネルページの [コミュニティにアクセス] ボタンを非表示にします。</string>
+    <string name="revanced_hide_community_button_title">[コミュニティにアクセス] ボタンを非表示</string>
     <string name="revanced_hide_community_posts_channel_summary_off">チャンネルページの [ホーム] からショート動画欄を非表示にします。</string>
     <string name="revanced_hide_community_posts_channel_summary_on">チャンネルページの [ホーム] からショート動画欄を非表示にします。</string>
     <string name="revanced_hide_community_posts_channel_title">チャンネルページから非表示</string>
@@ -1465,9 +1465,9 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_double_tap_overlay_filter_summary_off">ダブルタップ時のオーバーレイフィルタを非表示にします。</string>
     <string name="revanced_hide_double_tap_overlay_filter_summary_on">ダブルタップ時のオーバーレイフィルタを非表示にします。</string>
     <string name="revanced_hide_double_tap_overlay_filter_title">ダブルタップオーバーレイフィルタを非表示</string>
-    <string name="revanced_hide_download_button_summary_off">オフライン保存ボタンを非表示にします。</string>
-    <string name="revanced_hide_download_button_summary_on">オフライン保存ボタンを非表示にします。</string>
-    <string name="revanced_hide_download_button_title">オフライン保存ボタンを非表示</string>
+    <string name="revanced_hide_download_button_summary_off">[オフライン] ボタンを非表示にします。</string>
+    <string name="revanced_hide_download_button_summary_on">[オフライン] ボタンを非表示にします。</string>
+    <string name="revanced_hide_download_button_title">[オフライン] ボタンを非表示</string>
     <string name="revanced_hide_end_screen_cards_summary_off">全画面表示で動画の最後に表示されるおすすめの動画を非表示にします。</string>
     <string name="revanced_hide_end_screen_cards_summary_on">全画面表示で動画の最後に表示されるおすすめの動画を非表示にします。</string>
     <string name="revanced_hide_end_screen_cards_title">終了画面のカードを非表示</string>
@@ -1510,9 +1510,9 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_featured_videos_section_summary_off">情報カードセクションからおすすめ動画セクションを非表示にします。</string>
     <string name="revanced_hide_featured_videos_section_summary_on">情報カードセクションからおすすめ動画セクションを非表示にします。</string>
     <string name="revanced_hide_featured_videos_section_title">注目の動画セクションを非表示</string>
-    <string name="revanced_hide_feed_captions_button_off">字幕ボタンを非表示にします。</string>
-    <string name="revanced_hide_feed_captions_button_on">字幕ボタンを非表示にします。</string>
-    <string name="revanced_hide_feed_captions_button_title">字幕ボタンを非表示</string>
+    <string name="revanced_hide_feed_captions_button_off">[字幕] ボタンを非表示にします。</string>
+    <string name="revanced_hide_feed_captions_button_on">[字幕] ボタンを非表示にします。</string>
+    <string name="revanced_hide_feed_captions_button_title">[字幕] ボタンを非表示</string>
     <string name="revanced_hide_feed_flyout_menu_filter_strings_summary">フライアウトメニューから非表示にするメニューを入力してください (改行区切り)。</string>
     <string name="revanced_hide_feed_flyout_menu_filter_strings_title">フィードのフライアウトメニューのフィルター</string>
     <string name="revanced_hide_feed_flyout_menu_filter_type_summary_off">現在の設定: 設定したキーワードが完全に一致した場合にメニューを非表示にします。&lt;br&gt;&lt;br&gt;例えば、&lt;b&gt;[キューの最初に追加] &lt;/b&gt;メニューを非表示にしたい場合、&lt;b&gt;「キューの最初に追加」&lt;/b&gt;のみをキーワードとして使用できます。</string>
@@ -1549,9 +1549,9 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_how_this_was_made_section_summary_off">概要欄から「制作の裏側」セクションを非表示にします。</string>
     <string name="revanced_hide_how_this_was_made_section_summary_on">概要欄から「制作の裏側」セクションを非表示にします。</string>
     <string name="revanced_hide_how_this_was_made_section_title">「制作の裏側」セクションを非表示</string>
-    <string name="revanced_hide_hype_button_summary_off">ハイプボタンを非表示にします。</string>
-    <string name="revanced_hide_hype_button_summary_on">ハイプボタンを非表示にします。</string>
-    <string name="revanced_hide_hype_button_title">ハイプボタンを非表示</string>
+    <string name="revanced_hide_hype_button_summary_off">[ハイプ] ボタンを非表示にします。</string>
+    <string name="revanced_hide_hype_button_summary_on">[ハイプ] ボタンを非表示にします。</string>
+    <string name="revanced_hide_hype_button_title">[ハイプ] ボタンを非表示</string>
     <string name="revanced_hide_hype_points_section_summary_off">ハイプポイントセクションを非表示にします。</string>
     <string name="revanced_hide_hype_points_section_summary_on">ハイプポイントセクションを非表示にします。</string>
     <string name="revanced_hide_hype_points_section_title">ハイプポイントセクションを非表示</string>
@@ -1650,31 +1650,31 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_movie_shelf_summary_off">「YouTube の映画とテレビ番組」欄を非表示にします。</string>
     <string name="revanced_hide_movie_shelf_summary_on">「YouTube の映画とテレビ番組」欄を非表示にします。</string>
     <string name="revanced_hide_movie_shelf_title">映画欄を非表示</string>
-    <string name="revanced_hide_navigation_bar_summary_off">ナビゲーションバー (ホームボタンや登録チャンネルボタンなど) を非表示にします。</string>
-    <string name="revanced_hide_navigation_bar_summary_on">ナビゲーションバー (ホームボタンや登録チャンネルボタンなど) を非表示にします。</string>
+    <string name="revanced_hide_navigation_bar_summary_off">ナビゲーションバー ([ホーム]、[登録チャンネル] などのボタン) を非表示にします。</string>
+    <string name="revanced_hide_navigation_bar_summary_on">ナビゲーションバー ([ホーム]、[登録チャンネル] などのボタン) を非表示にします。</string>
     <string name="revanced_hide_navigation_bar_title">ナビゲーションバーを非表示</string>
     <string name="revanced_hide_navigation_create_button_summary_off">作成ボタンを非表示にします。</string>
     <string name="revanced_hide_navigation_create_button_summary_on">作成ボタンを非表示にします。</string>
     <string name="revanced_hide_navigation_create_button_title">作成ボタンを非表示</string>
-    <string name="revanced_hide_navigation_home_button_summary_off">ホームボタンを非表示にします。</string>
-    <string name="revanced_hide_navigation_home_button_summary_on">ホームボタンを非表示にします。</string>
-    <string name="revanced_hide_navigation_home_button_title">ホームボタンを非表示</string>
+    <string name="revanced_hide_navigation_home_button_summary_off">[ホーム] ボタンを非表示にします。</string>
+    <string name="revanced_hide_navigation_home_button_summary_on">[ホーム] ボタンを非表示にします。</string>
+    <string name="revanced_hide_navigation_home_button_title">[ホーム] ボタンを非表示</string>
     <string name="revanced_hide_navigation_label_summary_off">ナビゲーションバーのラベルを非表示にします。</string>
     <string name="revanced_hide_navigation_label_summary_on">ナビゲーションバーのラベルを非表示にします。</string>
     <string name="revanced_hide_navigation_label_title">ナビゲーションバーのラベルを非表示</string>
-    <string name="revanced_hide_navigation_library_button_summary_off">ライブラリボタンを非表示にします。</string>
-    <string name="revanced_hide_navigation_library_button_summary_on">ライブラリボタンを非表示にします。</string>
-    <string name="revanced_hide_navigation_library_button_title">ライブラリボタンを非表示</string>
+    <string name="revanced_hide_navigation_library_button_summary_off">[ライブラリ] ボタンを非表示にします。</string>
+    <string name="revanced_hide_navigation_library_button_summary_on">[ライブラリ] ボタンを非表示にします。</string>
+    <string name="revanced_hide_navigation_library_button_title">[ライブラリ] ボタンを非表示</string>
     <!-- modified by lavinhoque33, 2026-10-16: Hide new content dot string. -->
-    <string name="revanced_hide_navigation_notifications_button_summary_off">通知ボタンを非表示にします。</string>
-    <string name="revanced_hide_navigation_notifications_button_summary_on">通知ボタンを非表示にします。</string>
-    <string name="revanced_hide_navigation_notifications_button_title">通知ボタンを非表示</string>
-    <string name="revanced_hide_navigation_shorts_button_summary_off">ショートボタンを非表示にします。</string>
-    <string name="revanced_hide_navigation_shorts_button_summary_on">ショートボタンを非表示にします。</string>
-    <string name="revanced_hide_navigation_shorts_button_title">ショートボタンを非表示</string>
-    <string name="revanced_hide_navigation_subscriptions_button_summary_off">登録チャンネルボタンを非表示にします。</string>
-    <string name="revanced_hide_navigation_subscriptions_button_summary_on">登録チャンネルボタンを非表示にします。</string>
-    <string name="revanced_hide_navigation_subscriptions_button_title">登録チャンネルボタンを非表示</string>
+    <string name="revanced_hide_navigation_notifications_button_summary_off">[通知] ボタンを非表示にします。</string>
+    <string name="revanced_hide_navigation_notifications_button_summary_on">[通知] ボタンを非表示にします。</string>
+    <string name="revanced_hide_navigation_notifications_button_title">[通知] ボタンを非表示</string>
+    <string name="revanced_hide_navigation_shorts_button_summary_off">[ショート] ボタンを非表示にします。</string>
+    <string name="revanced_hide_navigation_shorts_button_summary_on">[ショート] ボタンを非表示にします。</string>
+    <string name="revanced_hide_navigation_shorts_button_title">[ショート] ボタンを非表示</string>
+    <string name="revanced_hide_navigation_subscriptions_button_summary_off">[登録チャンネル] ボタンを非表示にします。</string>
+    <string name="revanced_hide_navigation_subscriptions_button_summary_on">[登録チャンネル] ボタンを非表示にします。</string>
+    <string name="revanced_hide_navigation_subscriptions_button_title">[登録チャンネル] ボタンを非表示</string>
     <string name="revanced_hide_notify_me_button_summary_off">配信予定の動画にある [通知を受け取る] ボタンを非表示にします。</string>
     <string name="revanced_hide_notify_me_button_summary_on">配信予定の動画にある [通知を受け取る] ボタンを非表示にします。</string>
     <string name="revanced_hide_notify_me_button_title">[通知を受け取る] ボタンを非表示</string>
@@ -1684,29 +1684,29 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_playables_summary_off">Playables (アプリやウェブ版ですぐにゲームが遊べる機能) を非表示にします。</string>
     <string name="revanced_hide_playables_summary_on">Playables (アプリやウェブ版ですぐにゲームが遊べる機能) を非表示にします。</string>
     <string name="revanced_hide_playables_title">Playables を非表示</string>
-    <string name="revanced_hide_player_autoplay_button_summary_off">自動再生ボタンを非表示にします。</string>
-    <string name="revanced_hide_player_autoplay_button_summary_on">自動再生ボタンを非表示にします。</string>
-    <string name="revanced_hide_player_autoplay_button_title">[自動再生] ボタンを非表示</string>
-    <string name="revanced_hide_player_cast_button_summary_off">[キャスト] ボタンを非表示にします。</string>
-    <string name="revanced_hide_player_cast_button_summary_on">[キャスト] ボタンを非表示にします。</string>
-    <string name="revanced_hide_player_cast_button_title">[キャスト] ボタンを非表示</string>
-    <string name="revanced_hide_player_collapse_button_summary_off">プレーヤーから最小化ボタンを非表示にします。</string>
-    <string name="revanced_hide_player_collapse_button_summary_on">プレーヤーから最小化ボタンを非表示にします。</string>
-    <string name="revanced_hide_player_collapse_button_title">最小化ボタンを非表示</string>
+    <string name="revanced_hide_player_autoplay_button_summary_off">[自動再生] の切り替えスイッチを非表示にします。</string>
+    <string name="revanced_hide_player_autoplay_button_summary_on">[自動再生] の切り替えスイッチを非表示にします。</string>
+    <string name="revanced_hide_player_autoplay_button_title">[自動再生] の切り替えスイッチを非表示</string>
+    <string name="revanced_hide_player_cast_button_summary_off">キャストボタンを非表示にします。</string>
+    <string name="revanced_hide_player_cast_button_summary_on">キャストボタンを非表示にします。</string>
+    <string name="revanced_hide_player_cast_button_title">キャストボタンを非表示</string>
+    <string name="revanced_hide_player_collapse_button_summary_off">プレーヤーから [最小化] ボタンを非表示にします。</string>
+    <string name="revanced_hide_player_collapse_button_summary_on">プレーヤーから [最小化] ボタンを非表示にします。</string>
+    <string name="revanced_hide_player_collapse_button_title">[最小化] ボタンを非表示</string>
     <string name="revanced_hide_player_control_buttons_background_summary_off">プレーヤー コントロールの背景は表示されます</string>
     <string name="revanced_hide_player_control_buttons_background_summary_on">プレーヤー コントロールの背景は表示されません</string>
     <string name="revanced_hide_player_control_buttons_background_title">プレーヤー コントロールの背景を非表示</string>
-    <string name="revanced_hide_player_flyout_menu_ambient_mode_summary_off">[アンビエントモード] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_ambient_mode_summary_on">[アンビエントモード] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_ambient_mode_title">[アンビエントモード] メニューを非表示</string>
-    <string name="revanced_hide_player_flyout_menu_audio_track_summary_off">[音声トラック] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_audio_track_summary_on">[音声トラック] メニューを非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_ambient_mode_summary_off">プレーヤーの設定メニューから [アンビエント モード] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_ambient_mode_summary_on">プレーヤーの設定メニューから [アンビエント モード] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_ambient_mode_title">[アンビエント モード] メニューを非表示</string>
+    <string name="revanced_hide_player_flyout_menu_audio_track_summary_off">プレーヤーの設定メニューから [音声トラック] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_audio_track_summary_on">プレーヤーの設定メニューから [音声トラック] を非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_audio_track_title">[音声トラック] メニューを非表示</string>
     <string name="revanced_hide_player_flyout_menu_captions_footer_summary_off">[字幕] メニューの下にあるスペースを削除します。</string>
     <string name="revanced_hide_player_flyout_menu_captions_footer_summary_on">[字幕] メニューの下にあるスペースを削除します。</string>
     <string name="revanced_hide_player_flyout_menu_captions_footer_title">[字幕] メニュー下のスペースを削除</string>
-    <string name="revanced_hide_player_flyout_menu_captions_summary_off">[字幕] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_captions_summary_on">[字幕] メニューを非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_captions_summary_off">プレーヤーの設定メニューから [字幕] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_captions_summary_on">プレーヤーの設定メニューから [字幕] を非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_captions_title">[字幕] メニューを非表示</string>
     <string name="revanced_hide_player_flyout_menu_enhanced_bitrate_summary_off">画質設定メニューから [1080p Premium] を非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_enhanced_bitrate_summary_on">画質設定メニューから [1080p Premium] を非表示にします。</string>
@@ -1717,20 +1717,20 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_player_flyout_menu_listen_with_youtube_music_summary_off">[YouTube Music で聴く] メニューを非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_listen_with_youtube_music_summary_on">[YouTube Music で聴く] メニューを非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_listen_with_youtube_music_title">[YouTube Music で聴く] メニューを非表示</string>
-    <string name="revanced_hide_player_flyout_menu_lock_screen_summary_off">[画面のロック] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_lock_screen_summary_on">[画面のロック] メニューを非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_lock_screen_summary_off">プレーヤーの設定メニューから [画面のロック] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_lock_screen_summary_on">プレーヤーの設定メニューから [画面のロック] を非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_lock_screen_title">[画面のロック] メニューを非表示</string>
-    <string name="revanced_hide_player_flyout_menu_loop_video_summary_off">[動画のループ再生] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_loop_video_summary_on">[動画のループ再生] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_loop_video_title">[ループ再生] メニューを非表示</string>
+    <string name="revanced_hide_player_flyout_menu_loop_video_summary_off">プレーヤーの設定メニューから [動画のループ再生] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_loop_video_summary_on">プレーヤーの設定メニューから [動画のループ再生] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_loop_video_title">[動画のループ再生] メニューを非表示</string>
     <string name="revanced_hide_player_flyout_menu_more_info_summary_off">[詳細情報] メニューを非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_more_info_summary_on">[詳細情報] メニューを非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_more_info_title">[詳細情報] メニューを非表示</string>
-    <string name="revanced_hide_player_flyout_menu_pip_summary_off">[ピクチャーインピクチャー] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_pip_summary_on">[ピクチャーインピクチャー] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_pip_title">[ピクチャーインピクチャー] メニューを非表示</string>
-    <string name="revanced_hide_player_flyout_menu_playback_speed_summary_off">[再生速度] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_playback_speed_summary_on">[再生速度] メニューを非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_pip_summary_off">[ピクチャー イン ピクチャー] メニューを非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_pip_summary_on">[ピクチャー イン ピクチャー] メニューを非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_pip_title">[ピクチャー イン ピクチャー] メニューを非表示</string>
+    <string name="revanced_hide_player_flyout_menu_playback_speed_summary_off">プレーヤーの設定メニューから [再生速度] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_playback_speed_summary_on">プレーヤーの設定メニューから [再生速度] を非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_playback_speed_title">[再生速度] メニューを非表示</string>
     <string name="revanced_hide_player_flyout_menu_premium_controls_summary_off">[Premium のコントロール] メニューを非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_premium_controls_summary_on">[Premium のコントロール] メニューを非表示にします。</string>
@@ -1738,20 +1738,20 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_player_flyout_menu_quality_footer_summary_off">[画質] メニューの下にあるスペースを削除します。</string>
     <string name="revanced_hide_player_flyout_menu_quality_footer_summary_on">[画質] メニューの下にあるスペースを削除します。</string>
     <string name="revanced_hide_player_flyout_menu_quality_footer_title">[画質] メニューの下のスペースを削除</string>
-    <string name="revanced_hide_player_flyout_menu_quality_header_summary_off">画質メニューの上にあるスペースを削除します。</string>
-    <string name="revanced_hide_player_flyout_menu_quality_header_summary_on">画質メニューの上にあるスペースを削除します。</string>
+    <string name="revanced_hide_player_flyout_menu_quality_header_summary_off">[画質] メニューの上にあるスペースを削除します。</string>
+    <string name="revanced_hide_player_flyout_menu_quality_header_summary_on">[画質] メニューの上にあるスペースを削除します。</string>
     <string name="revanced_hide_player_flyout_menu_quality_header_title">[画質] メニューの上のスペースを削除</string>
-    <string name="revanced_hide_player_flyout_menu_report_summary_off">[報告] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_report_summary_on">[報告] メニューを非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_report_summary_off">プレーヤーの設定メニューから [報告] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_report_summary_on">プレーヤーの設定メニューから [報告] を非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_report_title">[報告] メニューを非表示</string>
-    <string name="revanced_hide_player_flyout_menu_sleep_timer_summary_off">[スリープタイマー] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_sleep_timer_summary_on">[スリープタイマー] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_sleep_timer_title">[スリープタイマー] を非表示</string>
-    <string name="revanced_hide_player_flyout_menu_stable_volume_summary_off">[一定音量] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_stable_volume_summary_on">[一定音量] メニューを非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_sleep_timer_summary_off">プレーヤーの設定メニューから [スリープ タイマー] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_sleep_timer_summary_on">プレーヤーの設定メニューから [スリープ タイマー] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_sleep_timer_title">[スリープ タイマー] メニューを非表示</string>
+    <string name="revanced_hide_player_flyout_menu_stable_volume_summary_off">プレーヤーの設定メニューから [一定音量] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_stable_volume_summary_on">プレーヤーの設定メニューから [一定音量] を非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_stable_volume_title">[一定音量] メニューを非表示</string>
-    <string name="revanced_hide_player_flyout_menu_stats_for_nerds_summary_off">[統計情報] メニューを非表示にします。</string>
-    <string name="revanced_hide_player_flyout_menu_stats_for_nerds_summary_on">[統計情報] メニューを非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_stats_for_nerds_summary_off">プレーヤーの設定メニューから [統計情報] を非表示にします。</string>
+    <string name="revanced_hide_player_flyout_menu_stats_for_nerds_summary_on">プレーヤーの設定メニューから [統計情報] を非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_stats_for_nerds_title">[統計情報] メニューを非表示</string>
     <string name="revanced_hide_player_flyout_menu_watch_in_vr_summary_off">[VR で見る] メニューを非表示にします。</string>
     <string name="revanced_hide_player_flyout_menu_watch_in_vr_summary_on">[VR で見る] メニューを非表示にします。</string>
@@ -1768,9 +1768,9 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_player_previous_next_button_summary_off">前の動画に戻る/次の動画に進むボタンを非表示にします。</string>
     <string name="revanced_hide_player_previous_next_button_summary_on">前の動画に戻る/次の動画に進むボタンを非表示にします。</string>
     <string name="revanced_hide_player_previous_next_button_title">前の動画に戻る/次の動画に進むボタンを非表示</string>
-    <string name="revanced_hide_player_youtube_music_button_summary_off">[YouTube Music] ボタンを非表示にします。</string>
-    <string name="revanced_hide_player_youtube_music_button_summary_on">[YouTube Music] ボタンを非表示にします。</string>
-    <string name="revanced_hide_player_youtube_music_button_title">[YouTube Music] ボタンを非表示</string>
+    <string name="revanced_hide_player_youtube_music_button_summary_off">YouTube Music ボタンを非表示にします。</string>
+    <string name="revanced_hide_player_youtube_music_button_summary_on">YouTube Music ボタンを非表示にします。</string>
+    <string name="revanced_hide_player_youtube_music_button_title">YouTube Music ボタンを非表示</string>
     <string name="revanced_hide_playlist_button_summary_off">[保存] ボタンを非表示にします。</string>
     <string name="revanced_hide_playlist_button_summary_on">[保存] ボタンを非表示にします。</string>
     <string name="revanced_hide_playlist_button_title">[保存] ボタンを非表示</string>
@@ -1788,16 +1788,16 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_promotion_alert_banner_title">プロモーションバナーを非表示</string>
     <string name="revanced_hide_quick_actions_live_chat_button_summary_off">ライブのチャットボタンを非表示にします。</string>
     <string name="revanced_hide_quick_actions_live_chat_button_summary_on">ライブのチャットボタンを非表示にします。</string>
-    <string name="revanced_hide_quick_actions_live_chat_button_title">[チャット] ボタンを非表示</string>
+    <string name="revanced_hide_quick_actions_live_chat_button_title">チャットボタンを非表示</string>
     <string name="revanced_hide_quick_actions_open_mix_playlist_button_summary_off">ミックスリストを開くボタンを非表示にします。</string>
     <string name="revanced_hide_quick_actions_open_mix_playlist_button_summary_on">ミックスリストを開くボタンを非表示にします。</string>
     <string name="revanced_hide_quick_actions_open_mix_playlist_button_title">ミックスリストを開くボタンを非表示</string>
     <string name="revanced_hide_quick_actions_open_playlist_button_summary_off">再生リストを開くボタンを非表示にします。</string>
     <string name="revanced_hide_quick_actions_open_playlist_button_summary_on">再生リストを開くボタンを非表示にします。</string>
     <string name="revanced_hide_quick_actions_open_playlist_button_title">再生リストを開くボタンを非表示</string>
-    <string name="revanced_hide_quick_actions_share_button_summary_off">[共有] ボタンを非表示にします。</string>
-    <string name="revanced_hide_quick_actions_share_button_summary_on">[共有] ボタンを非表示にします。</string>
-    <string name="revanced_hide_quick_actions_share_button_title">[共有] ボタンを非表示</string>
+    <string name="revanced_hide_quick_actions_share_button_summary_off">共有ボタンを非表示にします。</string>
+    <string name="revanced_hide_quick_actions_share_button_summary_on">共有ボタンを非表示にします。</string>
+    <string name="revanced_hide_quick_actions_share_button_title">共有ボタンを非表示</string>
     <string name="revanced_hide_quick_actions_summary_off">プレーヤー内の下部に表示されるボタン類をすべて非表示にします。</string>
     <string name="revanced_hide_quick_actions_summary_on">プレーヤー内の下部に表示されるボタン類をすべて非表示にします。</string>
     <string name="revanced_hide_quick_actions_title">クイックアクションコンテナを非表示</string>
@@ -1813,9 +1813,9 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_report_button_summary_off">[報告] ボタンを非表示にします。</string>
     <string name="revanced_hide_report_button_summary_on">[報告] ボタンを非表示にします。</string>
     <string name="revanced_hide_report_button_title">[報告] ボタンを非表示</string>
-    <string name="revanced_hide_rewards_button_summary_off">[特典] ボタンを非表示にします。</string>
-    <string name="revanced_hide_rewards_button_summary_on">[特典] ボタンを非表示にします。</string>
-    <string name="revanced_hide_rewards_button_title">[特典] ボタンを非表示</string>
+    <string name="revanced_hide_rewards_button_summary_off">特典ボタンを非表示にします。</string>
+    <string name="revanced_hide_rewards_button_summary_on">特典ボタンを非表示にします。</string>
+    <string name="revanced_hide_rewards_button_title">特典ボタンを非表示</string>
     <string name="revanced_hide_search_bar_back_button_summary_off">検索バーの戻るボタンを非表示にします。</string>
     <string name="revanced_hide_search_bar_back_button_summary_on">検索バーの戻るボタンを非表示にします。</string>
     <string name="revanced_hide_search_bar_back_button_title">検索バーの戻るボタンを非表示</string>
@@ -1863,11 +1863,11 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shopping_links_summary_off">概要欄にある商品のリンクを非表示にします。</string>
     <string name="revanced_hide_shopping_links_summary_on">概要欄にある商品のリンクを非表示にします。</string>
     <string name="revanced_hide_shopping_links_title">商品へのリンクを非表示</string>
-    <string name="revanced_hide_shorts_auto_dubbed_label_summary_off">「オートダビング版」ラベルを非表示にします。</string>
-    <string name="revanced_hide_shorts_auto_dubbed_label_summary_on">「オートダビング版」ラベルを非表示にします。</string>
-    <string name="revanced_hide_shorts_auto_dubbed_label_title">「吹替版」ラベルを非表示</string>
-    <string name="revanced_hide_shorts_buy_super_thanks_button_summary_off">[Super Thanks] ボタンを非表示にします。</string>
-    <string name="revanced_hide_shorts_buy_super_thanks_button_summary_on">[Super Thanks] ボタンを非表示にします。</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_summary_off">ショート動画の「オートダビング版」ラベルを非表示にします。</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_summary_on">ショート動画の「オートダビング版」ラベルを非表示にします。</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_title">「オートダビング版」ラベルを非表示</string>
+    <string name="revanced_hide_shorts_buy_super_thanks_button_summary_off">ショート動画の [Super Thanks] ボタンを非表示にします。</string>
+    <string name="revanced_hide_shorts_buy_super_thanks_button_summary_on">ショート動画の [Super Thanks] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_buy_super_thanks_button_title">[Super Thanks] ボタンを非表示</string>
     <string name="revanced_hide_shorts_channel_bar_summary_off">プレーヤー下部に表示されるチャンネルのバーを非表示にします。</string>
     <string name="revanced_hide_shorts_channel_bar_summary_on">プレーヤー下部に表示されるチャンネルのバーを非表示にします。</string>
@@ -1875,7 +1875,7 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_comments_panel_summary_off">コメントパネルを非表示にします。</string>
     <string name="revanced_hide_shorts_comments_panel_summary_on">コメントパネルを非表示にします。</string>
     <string name="revanced_hide_shorts_comments_panel_title">コメントパネルを非表示</string>
-    <string name="revanced_shorts_ambient_mode_title">ショート動画でのアンビエントモード</string>
+    <string name="revanced_shorts_ambient_mode_title">ショート動画でのアンビエント モード</string>
     <string name="revanced_shorts_ambient_mode_summary">横長の動画など、画面全体に収まらないショート動画の周囲の余白を、動画の色に合わせた柔らかな光のエフェクトで埋めます。ショート動画の再生中はバッテリーの消費量が増加します。設定変更後に開いたショート動画から適用されます。</string>
     <string name="revanced_hide_shorts_floating_button_summary_off">[このサウンドを使用する] のようなフローティングボタンを、[ショート] タブから非表示にします。</string>
     <string name="revanced_hide_shorts_floating_button_summary_on">[このサウンドを使用する] のようなフローティングボタンを、[ショート] タブから非表示にします。</string>
@@ -1887,7 +1887,7 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_hashtag_button_summary_on">ハッシュタグ ボタンは表示されません</string>
     <string name="revanced_hide_shorts_hashtag_button_title">ハッシュタグ ボタンを非表示</string>
     <string name="revanced_hide_shorts_lens_button_summary_off">ショート動画を一時停止したときに表示される [レンズ] ボタンを非表示にします。</string>
-    <string name="revanced_hide_shorts_lens_button_summary_on">ショート動画を一時停止した際に表示される [レンズ] ボタンを非表示にします。</string>
+    <string name="revanced_hide_shorts_lens_button_summary_on">ショート動画を一時停止したときに表示される [レンズ] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_lens_button_title">[レンズ] ボタンを非表示</string>
     <string name="revanced_hide_shorts_live_header_summary_off">縦型のライブ配信のプレーヤー内で上部に表示されるチャンネル名などを非表示にします。\n\nヘッダーの戻るボタンは非表示になりません。</string>
     <string name="revanced_hide_shorts_live_header_summary_on">縦型のライブ配信のプレーヤー内で上部に表示されるチャンネル名などを非表示にします。\n\nヘッダーの戻るボタンは非表示になりません。</string>
@@ -1921,9 +1921,9 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_play_pause_button_background_title">ボタンの背景を非表示</string>
     <string name="revanced_shorts_play_pause_button_background_opacity_title">再生/一時停止ボタンの背景の不透明度</string>
     <string name="revanced_shorts_play_pause_button_background_opacity_summary">ショート動画をタップしたときに表示される再生/一時停止アイコンの背後にある暗い円形の背景の不透明度を調整します。60% に設定すると元の不透明度になります。背景が非表示の場合は適用されません。</string>
-    <string name="revanced_hide_shorts_save_music_button_summary_off">楽曲の保存ボタンを非表示にします。</string>
-    <string name="revanced_hide_shorts_save_music_button_summary_on">楽曲の保存ボタンを非表示にします。</string>
-    <string name="revanced_hide_shorts_save_music_button_title">[保存] ボタンを非表示</string>
+    <string name="revanced_hide_shorts_save_music_button_summary_off">ショート動画の楽曲を保存するボタンを非表示にします。</string>
+    <string name="revanced_hide_shorts_save_music_button_summary_on">ショート動画の楽曲を保存するボタンを非表示にします。</string>
+    <string name="revanced_hide_shorts_save_music_button_title">楽曲の保存ボタンを非表示</string>
     <string name="revanced_hide_shorts_search_suggestions_button_summary_off">検索候補のボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_search_suggestions_button_summary_on">検索候補のボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_search_suggestions_button_title">検索候補のボタンを非表示</string>
@@ -1941,12 +1941,12 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_shelf_video_description_summary_off">概要欄から非表示にします。</string>
     <string name="revanced_hide_shorts_shelf_video_description_summary_on">概要欄から非表示にします。</string>
     <string name="revanced_hide_shorts_shelf_video_description_title">概要欄から非表示</string>
-    <string name="revanced_hide_shorts_shopping_button_summary_off">プレーヤー内の左下に表示される [購入] ボタンを非表示にします。</string>
-    <string name="revanced_hide_shorts_shopping_button_summary_on">プレーヤー内の左下に表示される [購入] ボタンを非表示にします。</string>
-    <string name="revanced_hide_shorts_shopping_button_title">[購入] ボタンを非表示</string>
-    <string name="revanced_hide_shorts_sound_button_summary_off">プレーヤー右下に表示される楽曲のボタンを非表示にします。</string>
-    <string name="revanced_hide_shorts_sound_button_summary_on">プレーヤー右下に表示される楽曲のボタンを非表示にします。</string>
-    <string name="revanced_hide_shorts_sound_button_title">楽曲ボタンを非表示</string>
+    <string name="revanced_hide_shorts_shopping_button_summary_off">ショート動画の一時停止中に表示されるショッピング アイコンを非表示にします。</string>
+    <string name="revanced_hide_shorts_shopping_button_summary_on">ショート動画の一時停止中に表示されるショッピング アイコンを非表示にします。</string>
+    <string name="revanced_hide_shorts_shopping_button_title">ショッピング アイコンを非表示</string>
+    <string name="revanced_hide_shorts_sound_button_summary_off">プレーヤー右下に表示されるサウンド アイコンを非表示にします。</string>
+    <string name="revanced_hide_shorts_sound_button_summary_on">プレーヤー右下に表示されるサウンド アイコンを非表示にします。</string>
+    <string name="revanced_hide_shorts_sound_button_title">サウンド アイコンを非表示</string>
     <string name="revanced_hide_shorts_sound_metadata_label_summary_off">プレーヤー下部に表示される楽曲のラベルを非表示にします。</string>
     <string name="revanced_hide_shorts_sound_metadata_label_summary_on">プレーヤー下部に表示される楽曲のラベルを非表示にします。</string>
     <string name="revanced_hide_shorts_sound_metadata_label_title">楽曲のラベルを非表示</string>
@@ -1956,21 +1956,21 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_subscribe_button_summary_off">[チャンネル登録] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_subscribe_button_summary_on">[チャンネル登録] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_subscribe_button_title">[チャンネル登録] ボタンを非表示</string>
-    <string name="revanced_hide_shorts_tagged_products_summary_off">タグ付けされた商品を非表示にします。</string>
-    <string name="revanced_hide_shorts_tagged_products_summary_on">タグ付けされた商品を非表示にします。</string>
-    <string name="revanced_hide_shorts_tagged_products_title">タグ付き商品を非表示</string>
-    <string name="revanced_hide_shorts_toolbar_summary_off">ツールバー ([作成]、[検索] などのボタン) を非表示にします。</string>
-    <string name="revanced_hide_shorts_toolbar_summary_on">ツールバー ([作成]、[検索] などのボタン) を非表示にします。</string>
+    <string name="revanced_hide_shorts_tagged_products_summary_off">ショート動画のタグ付けされた商品を非表示にします。</string>
+    <string name="revanced_hide_shorts_tagged_products_summary_on">ショート動画のタグ付けされた商品を非表示にします。</string>
+    <string name="revanced_hide_shorts_tagged_products_title">タグ付けされた商品を非表示</string>
+    <string name="revanced_hide_shorts_toolbar_summary_off">ツールバー (作成、検索などのボタン) を非表示にします。</string>
+    <string name="revanced_hide_shorts_toolbar_summary_on">ツールバー (作成、検索などのボタン) を非表示にします。</string>
     <string name="revanced_hide_shorts_toolbar_title">ツールバーを非表示</string>
     <string name="revanced_hide_shorts_trends_button_summary_off">[急上昇] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_trends_button_summary_on">[急上昇] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_trends_button_title">[急上昇] ボタンを非表示</string>
-    <string name="revanced_hide_shorts_use_this_sound_button_summary_off">楽曲のボタンを押した際に表示される [このサウンドを使用する] ボタンを非表示にします。</string>
-    <string name="revanced_hide_shorts_use_this_sound_button_summary_on">楽曲のボタンを押した際に表示される [このサウンドを使用する] ボタンを非表示にします。</string>
+    <string name="revanced_hide_shorts_use_this_sound_button_summary_off">サウンド アイコンを押した際に表示される [このサウンドを使用する] ボタンを非表示にします。</string>
+    <string name="revanced_hide_shorts_use_this_sound_button_summary_on">サウンド アイコンを押した際に表示される [このサウンドを使用する] ボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_use_this_sound_button_title">[このサウンドを使用する] ボタンを非表示</string>
-    <string name="revanced_hide_shorts_use_this_template_button_summary_off">[テンプレートを使用] ボタンを非表示にします。</string>
-    <string name="revanced_hide_shorts_use_this_template_button_summary_on">[テンプレートを使用] ボタンを非表示にします。</string>
-    <string name="revanced_hide_shorts_use_this_template_button_title">[テンプレートを使用] ボタンを非表示</string>
+    <string name="revanced_hide_shorts_use_this_template_button_summary_off">ショート動画の [テンプレートを使う] ボタンを非表示にします。</string>
+    <string name="revanced_hide_shorts_use_this_template_button_summary_on">ショート動画の [テンプレートを使う] ボタンを非表示にします。</string>
+    <string name="revanced_hide_shorts_use_this_template_button_title">[テンプレートを使う] ボタンを非表示</string>
     <string name="revanced_hide_shorts_video_link_label_summary_off">フルの動画へのリンクラベルを非表示にします。</string>
     <string name="revanced_hide_shorts_video_link_label_summary_on">フルの動画へのリンクラベルを非表示にします。</string>
     <string name="revanced_hide_shorts_video_link_label_title">フルの動画のリンクラベルを非表示</string>
@@ -1983,16 +1983,16 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_snack_bar_summary_off">[共有] からリンクをコピーした際などに画面下部に表示されるポップアップを非表示にします。</string>
     <string name="revanced_hide_snack_bar_summary_on">[共有] からリンクをコピーした際などに画面下部に表示されるポップアップを非表示にします。</string>
     <string name="revanced_hide_snack_bar_title">スナックバーを非表示</string>
-    <string name="revanced_hide_start_trial_button_summary_off">[トライアル開始] ボタンを非表示にします。</string>
-    <string name="revanced_hide_start_trial_button_summary_on">[トライアル開始] ボタンを非表示にします。</string>
+    <string name="revanced_hide_start_trial_button_summary_off">[トライアルを開始] ボタンを非表示にします。</string>
+    <string name="revanced_hide_start_trial_button_summary_on">[トライアルを開始] ボタンを非表示にします。</string>
     <string name="revanced_hide_start_trial_button_title">[トライアルを開始] ボタンを非表示</string>
     <!-- modified by lavinhoque33, 2026-10-16: Hide status bar strings. -->
-    <string name="revanced_hide_stop_ads_button_summary_off">[広告の停止] ボタンを非表示にします。</string>
-    <string name="revanced_hide_stop_ads_button_summary_on">[広告の停止] ボタンを非表示にします。</string>
-    <string name="revanced_hide_stop_ads_button_title">[広告の停止] ボタンを非表示</string>
-    <string name="revanced_hide_store_button_summary_off">[ストア] ボタンを非表示にします。</string>
-    <string name="revanced_hide_store_button_summary_on">[ストア] ボタンを非表示にします。</string>
-    <string name="revanced_hide_store_button_title">[ストア] ボタンを非表示</string>
+    <string name="revanced_hide_stop_ads_button_summary_off">広告の停止ボタンを非表示にします。</string>
+    <string name="revanced_hide_stop_ads_button_summary_on">広告の停止ボタンを非表示にします。</string>
+    <string name="revanced_hide_stop_ads_button_title">広告の停止ボタンを非表示</string>
+    <string name="revanced_hide_store_button_summary_off">チャンネルページの [ストアに移動] ボタンを非表示にします。</string>
+    <string name="revanced_hide_store_button_summary_on">チャンネルページの [ストアに移動] ボタンを非表示にします。</string>
+    <string name="revanced_hide_store_button_title">[ストアに移動] ボタンを非表示</string>
     <string name="revanced_hide_subscribed_channels_bar_summary_off">[登録チャンネル] タブの上部にある、登録しているチャンネル一覧を非表示にします。</string>
     <string name="revanced_hide_subscribed_channels_bar_summary_on">[登録チャンネル] タブの上部にある、登録しているチャンネル一覧を非表示にします。</string>
     <string name="revanced_hide_subscribed_channels_bar_title">チャンネルバーを非表示</string>
@@ -2011,11 +2011,11 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_timed_reactions_summary_off">Timed Reactions (コメント欄やライブチャットで絵文字でリアクションできる機能) を非表示にします。</string>
     <string name="revanced_hide_timed_reactions_summary_on">Timed Reactions (コメント欄やライブチャットで絵文字でリアクションできる機能) を非表示にします。</string>
     <string name="revanced_hide_timed_reactions_title">リアクションを非表示</string>
-    <string name="revanced_hide_toolbar_search_button_summary_off">[検索] ボタンを非表示にします。\n\n注意: [幅の広い検索バーを有効化] 設定がオンになっている場合、この設定は機能しない可能性があります。</string>
-    <string name="revanced_hide_toolbar_search_button_summary_on">"[検索] ボタンを非表示にします。
+    <string name="revanced_hide_toolbar_search_button_summary_off">検索ボタンを非表示にします。\n\n注意: [幅の広い検索バーを有効化] 設定がオンになっている場合、この設定は機能しない可能性があります。</string>
+    <string name="revanced_hide_toolbar_search_button_summary_on">"検索ボタンを非表示にします。
 
 注意: [幅の広い検索バーを有効化] 設定がオンになっている場合、この設定は機能しない可能性があります。"</string>
-    <string name="revanced_hide_toolbar_search_button_title">[検索] ボタンを非表示</string>
+    <string name="revanced_hide_toolbar_search_button_title">検索ボタンを非表示</string>
     <string name="revanced_hide_transcript_section_summary_off">概要欄から文字起こしセクションを非表示にします。</string>
     <string name="revanced_hide_transcript_section_summary_on">概要欄から文字起こしセクションを非表示にします。</string>
     <string name="revanced_hide_transcript_section_title">文字起こしセクションを非表示</string>
@@ -2186,11 +2186,11 @@ API キーは決して共有しないでください。キーにアクセスで�
 
 ミニプレーヤーをドラッグして画面の四隅に移動できます。"</string>
     <string name="revanced_miniplayer_drag_and_drop_title">ドラッグ&amp;ドロップを有効化</string>
-    <string name="revanced_miniplayer_hide_overlay_buttons_legacy_summary_off">拡大/縮小のボタンを非表示にします。\n\nミニプレーヤーをスワイプして拡大/縮小できます。</string>
-    <string name="revanced_miniplayer_hide_overlay_buttons_legacy_summary_on">"拡大/縮小のボタンを非表示にします。
+    <string name="revanced_miniplayer_hide_overlay_buttons_legacy_summary_off">拡大ボタンと閉じるボタンを非表示にします。\n\nミニプレーヤーをスワイプして拡大/縮小できます。</string>
+    <string name="revanced_miniplayer_hide_overlay_buttons_legacy_summary_on">"拡大ボタンと閉じるボタンを非表示にします。
 
 ミニプレーヤーをスワイプして拡大/縮小できます。"</string>
-    <string name="revanced_miniplayer_hide_overlay_buttons_legacy_title">拡大/縮小ボタンを非表示</string>
+    <string name="revanced_miniplayer_hide_overlay_buttons_legacy_title">拡大ボタンと閉じるボタンを非表示</string>
     <string name="revanced_miniplayer_hide_overlay_buttons_summary_off">オーバーレイボタンを非表示にします。</string>
     <string name="revanced_miniplayer_hide_overlay_buttons_summary_on">"オーバーレイボタンを非表示にします。"</string>
     <string name="revanced_miniplayer_hide_overlay_buttons_title">オーバーレイボタンを非表示</string>
@@ -2239,7 +2239,7 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_overlay_button_copy_video_url_timestamp_title">タイムスタンプ付き URL のコピーボタンを表示</string>
     <string name="revanced_overlay_button_copy_video_url_title">動画 URL のコピーボタンを表示</string>
     <string name="revanced_overlay_button_external_downloader_queue_manager_summary">外部ダウンローダーを起動する代わりに、キューマネージャーを開きます。</string>
-    <string name="revanced_overlay_button_external_downloader_queue_manager_title">[オフライン] ボタンでキューマネージャーを開く</string>
+    <string name="revanced_overlay_button_external_downloader_queue_manager_title">ダウンロードボタンでキューマネージャーを開く</string>
     <string name="revanced_overlay_button_external_downloader_title">ダウンロードボタンを表示</string>
     <string name="revanced_overlay_button_gemini_about_summary">"動画の長さによっては、解析に時間がかかる場合があります。長い動画の文字起こしは Gemini の制限を超える可能性があります。
 
@@ -2252,8 +2252,8 @@ API キーを取得するには、ここをタップしてください。"</stri
     <string name="revanced_overlay_button_gemini_summarize_api_key_title">Gemini API キー</string>
     <string name="revanced_overlay_button_gemini_summarize_summary">"タップすると動画の要約ができます。長押しすると文字起こしができます。
 
-要約と文字起こしの結果は、アプリを閉じたり、別の動画で Gemini を使用したりしない限り保存されたままになります。[Gemini] ボタンをもう一度タップすると結果が表示されます。"</string>
-    <string name="revanced_overlay_button_gemini_summarize_title">[Gemini] ボタンを表示</string>
+要約と文字起こしの結果は、アプリを閉じたり、別の動画で Gemini を使用したりしない限り保存されたままになります。Gemini ボタンをもう一度タップすると結果が表示されます。"</string>
+    <string name="revanced_overlay_button_gemini_summarize_title">Gemini ボタンを表示</string>
     <string name="revanced_overlay_button_loop_segment_cleared_toast">ループセグメントが消去されました。</string>
     <string name="revanced_overlay_button_loop_segment_copy_toast">ループセグメントの URL をコピーしました。</string>
     <string name="revanced_overlay_button_loop_segment_copy_unavailable_toast">最初に、ループの開始点と終了点を選択してください。</string>
@@ -2276,12 +2276,12 @@ API キーを取得するには、ここをタップしてください。"</stri
 タップして長押しすると、元に戻ります。
 
 注意: ライブ配信では動作しない可能性があります。"</string>
-    <string name="revanced_overlay_button_play_all_title">[すべて再生] ボタンを表示</string>
+    <string name="revanced_overlay_button_play_all_title">すべて再生ボタンを表示</string>
     <string name="revanced_overlay_button_play_all_type_entry_0">すべてのコンテンツ (時間順、昇順)</string>
     <string name="revanced_overlay_button_play_all_type_entry_1">すべてのコンテンツ (時間順)</string>
-    <string name="revanced_overlay_button_play_all_type_entry_10">「メンバーのみ」の動画</string>
-    <string name="revanced_overlay_button_play_all_type_entry_11">「メンバーのみ」のショート動画</string>
-    <string name="revanced_overlay_button_play_all_type_entry_12">「メンバーのみ」のライブ配信</string>
+    <string name="revanced_overlay_button_play_all_type_entry_10">メンバー限定の動画</string>
+    <string name="revanced_overlay_button_play_all_type_entry_11">メンバー限定のショート動画</string>
+    <string name="revanced_overlay_button_play_all_type_entry_12">メンバー限定のライブ配信</string>
     <string name="revanced_overlay_button_play_all_type_entry_2">すべてのコンテンツ (人気順)</string>
     <string name="revanced_overlay_button_play_all_type_entry_3">動画のみ (時間順)</string>
     <string name="revanced_overlay_button_play_all_type_entry_4">動画のみ (人気順)</string>
@@ -2304,8 +2304,8 @@ API キーを取得するには、ここをタップしてください。"</stri
     <string name="revanced_overlay_buttons_max_landscape_title">全画面表示モードでのボタンの最大数</string>
     <string name="revanced_overlay_buttons_max_portrait_summary">縦画面表示で表示するオーバーレイボタンの最大数です (全画面表示ボタンを除く)。すべて非表示にするには「0」と入力してください。\n\nこの上限を超えるボタンを表示するには、横にスワイプしてください。</string>
     <string name="revanced_overlay_buttons_max_portrait_title">縦画面表示モードでのボタンの最大数</string>
-    <string name="revanced_override_play_next_in_queue_summary_off">現在の設定: [キューの最初に追加] ボタンを押すと、YouTube のキューマネージャーが開きます。</string>
-    <string name="revanced_override_play_next_in_queue_summary_on">現在の設定: [キューの最初に追加] ボタンを押すと、RVX のキューマネージャーが開きます。</string>
+    <string name="revanced_override_play_next_in_queue_summary_off">現在の設定: [キューの最初に追加] を選択すると、YouTube のキューマネージャーが開きます。</string>
+    <string name="revanced_override_play_next_in_queue_summary_on">現在の設定: [キューの最初に追加] を選択すると、RVX のキューマネージャーが開きます。</string>
     <string name="revanced_override_play_next_in_queue_title">[キューの最初に追加] の動作を上書き</string>
     <string name="revanced_override_playlist_download_button_summary_off">再生リストの右上にあるダウンロードボタンを押すと外部ダウンローダーが開きます。</string>
     <string name="revanced_override_playlist_download_button_summary_on">再生リストの右上にあるダウンロードボタンを押すと外部ダウンローダーが開きます。</string>
@@ -2424,8 +2424,8 @@ API キーを取得するには、ここをタップしてください。"</stri
     <string name="revanced_preference_screen_account_menu_title">[マイページ] タブ</string>
     <string name="revanced_preference_screen_action_buttons_summary">プレーヤー下のアクションボタンを非表示または表示します。</string>
     <string name="revanced_preference_screen_ads_title">広告</string>
-    <string name="revanced_preference_screen_ambient_mode_summary">アンビエントモードの制限を回避またはアンビエントモードを無効にします。</string>
-    <string name="revanced_preference_screen_ambient_mode_title">アンビエントモード</string>
+    <string name="revanced_preference_screen_ambient_mode_summary">アンビエント モードの制限を回避またはアンビエント モードを無効にします。</string>
+    <string name="revanced_preference_screen_ambient_mode_title">アンビエント モード</string>
     <string name="revanced_preference_screen_carousel_shelf_summary">ホーム、検索結果、登録チャンネルにあるおすすめ欄を非表示または表示します。</string>
     <string name="revanced_preference_screen_carousel_shelf_title">おすすめ欄</string>
     <string name="revanced_preference_screen_category_bar_summary">フィード、検索、関連動画からカテゴリバー (「すべて」、「ゲーム」、「音楽」など) を非表示または表示します。</string>
@@ -3104,7 +3104,7 @@ uBlock Origin はこの問題の回避策を発見しました。これは、[�
 
 場合によっては、n-sig パターンのデコードに失敗し、動画の再生開始が遅れたり、動画のストリーミングが途切れたりする可能性があります。
 
-この問題は、プレーヤーのリロードボタンをタップして動画を再読み込みすることで簡単に解決できます (前提条件: [リロードボタンを表示] と [リロードボタンを常に表示] 設定が両方有効になっていること)。
+この問題は、プレーヤーのリロードボタンをタップして動画を再読み込みすることで簡単に解決できます (前提条件: [リロードボタンを表示] とリロードボタンの常時表示設定が両方有効になっていること)。
 
 JavaScript クライアントの中では、「TV Simply」が推奨されます。"</string>
     <string name="revanced_spoof_streaming_data_vr_auth_token_about_summary">認証トークンを取得する方法を確認するにはタップしてください。</string>
@@ -3201,14 +3201,14 @@ JavaScript クライアントの中では、「TV Simply」が推奨されます
     <string name="revanced_swipe_zone_label_seek">シーク</string>
     <string name="revanced_swipe_zone_label_speed">再生速度</string>
     <string name="revanced_swipe_zone_label_volume">音量</string>
-    <string name="revanced_switch_create_with_notifications_button_summary">"デバイスの情報を偽装して、[作成] ボタンと [通知] ボタンの位置を入れ替えます。
+    <string name="revanced_switch_create_with_notifications_button_summary">"デバイスの情報を偽装して、作成ボタンと通知ボタンの位置を入れ替えます。
 
 • この設定を変更しても、デバイスを再起動するまで有効にならない場合があります。
 • この設定を無効にすると、サーバーからさらに多くの広告が読み込まれます。
 • 動画広告を表示するには、この設定を無効にする必要があります。"</string>
-    <string name="revanced_switch_create_with_notifications_button_summary_off">[作成] ボタンと [通知] ボタンを入れ替えます。\n\n注意: これを有効にすると、動画広告が強制的に非表示になります。</string>
-    <string name="revanced_switch_create_with_notifications_button_summary_on">[作成] ボタンと [通知] ボタンを入れ替えます。</string>
-    <string name="revanced_switch_create_with_notifications_button_title">[作成] ボタンと [通知] ボタンを入れ替え</string>
+    <string name="revanced_switch_create_with_notifications_button_summary_off">作成ボタンと通知ボタンを入れ替えます。\n\n注意: これを有効にすると、動画広告が強制的に非表示になります。</string>
+    <string name="revanced_switch_create_with_notifications_button_summary_on">作成ボタンと通知ボタンを入れ替えます。</string>
+    <string name="revanced_switch_create_with_notifications_button_title">作成ボタンと通知ボタンを入れ替え</string>
     <string name="revanced_switch_create_with_notifications_button_user_dialog_message">この設定が有効にならない場合は、シークレットモードに切り替えてみてください。</string>
     <string name="revanced_transcript_cookies_about_summary">Cookie を取得する方法を確認するにはここをタップしてください。</string>
     <string name="revanced_transcript_cookies_about_title">Transcript Cookie について</string>
