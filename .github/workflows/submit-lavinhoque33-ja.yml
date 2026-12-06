@@ -59,8 +59,7 @@ jobs:
           git show "origin/$L10N_BRANCH:$SOURCE" > "$WORK/crowdin-en.xml"
           if ! cmp -s "$WORK/en.xml" "$WORK/sync-en.xml" || \
              ! cmp -s "$WORK/en.xml" "$WORK/crowdin-en.xml"; then
-            echo 'Waiting for Crowdin source synchronization.'
-            exit 0
+            echo 'Source snapshots differ; validating each string against upstream.'
           fi
           git show "$BASE:$JA" > "$WORK/upstream-ja.xml"
           git show "origin/$SYNC_BRANCH:$JA" > "$WORK/original-ja.xml"
@@ -176,11 +175,13 @@ jobs:
                   r'%%|%(?:\d+\$)?[sdf]', text(n)) if x != '%%')
 
           _, en, _, _ = load('en.xml')
+          _, sync_en, _, _ = load('sync-en.xml')
+          _, crowdin_en, _, _ = load('crowdin-en.xml')
           _, original, _, _ = load('original-ja.xml')
           data, upstream, old_blocks, end = load('upstream-ja.xml')
           _, crowdin, new_blocks, _ = load('crowdin-ja.xml')
-          if not en or not upstream:
-              raise ValueError('Source or upstream translation is empty')
+          if not en or not sync_en or not crowdin_en or not upstream:
+              raise ValueError('A source snapshot or upstream translation is empty')
 
           accepted = dict(original)
           for line in (work / 'merged.tsv').read_text().splitlines():
@@ -203,6 +204,11 @@ jobs:
               if signature(candidate) == signature(current):
                   continue
               if signature(candidate) == signature(baseline):
+                  continue
+              if (signature(source) != signature(sync_en.get(key))
+                      or signature(source) != signature(crowdin_en.get(key))):
+                  print(f'Skipped source mismatch: {key}')
+                  counts['source_mismatch'] += 1
                   continue
               if signature(current) != signature(baseline):
                   print(f'Skipped upstream conflict: {key}')
@@ -245,6 +251,7 @@ jobs:
           assert upstream.keys() <= result.keys(), 'Existing translation was removed'
           print('XML validation passed.')
           print(f"Updated: {counts['updated']}; added: {counts['added']}; "
+                f"source mismatches: {counts['source_mismatch']}; "
                 f"conflicts: {counts['conflict']}; placeholder mismatches: {counts['placeholder']}; "
                 f"attribute mismatches: {counts['attributes']}; empty/English ignored: {counts['empty_or_english']}")
           PY
