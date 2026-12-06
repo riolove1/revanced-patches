@@ -331,6 +331,35 @@ jobs:
           test "$MODE" = '100644'
           git update-index --cacheinfo "$MODE,$BLOB,$JA"
           TREE=$(git write-tree)
+          # Only update an open PR if its effective merge result would change.
+          # Upstream-only commits must not create redundant translation commits.
+          if [ "$STATE" = 'open' ]; then
+            if MERGE_RESULT=$(git merge-tree --write-tree --name-only --no-messages "$BASE" "$OLD"); then
+              if [ "$MERGE_RESULT" = "$TREE" ]; then
+                echo 'Existing PR already produces the desired merge result; no push needed.'
+                exit 0
+              fi
+              MERGED_TREE="$MERGE_RESULT"
+            else
+              MERGE_STATUS=$?
+              if [ "$MERGE_STATUS" -ne 1 ]; then
+                echo 'Could not simulate the existing PR merge; review manually.'
+                exit 1
+              fi
+              MERGED_TREE=$(printf '%s\n' "$MERGE_RESULT" | head -n 1)
+              CONFLICT_PATHS=$(printf '%s\n' "$MERGE_RESULT" | sed '1d' | sort -u)
+              if [ "$CONFLICT_PATHS" != "$JA" ]; then
+                echo 'Merge conflicts outside the Japanese XML; review manually.'
+                exit 1
+              fi
+              echo 'Japanese XML merge conflict; preparing the validated translation update.'
+            fi
+            git cat-file -e "$MERGED_TREE^{tree}"
+            if ! git diff --quiet "$MERGED_TREE" "$TREE" -- . ":(exclude)$JA"; then
+              echo 'Existing PR merge differs outside the Japanese XML; review manually.'
+              exit 1
+            fi
+          fi
           MESSAGE='chore(YouTube - Translations): Update `Japanese`'
           commit() {
             printf '%s\n\nTranslation-Upstream-Base: %s\n' "$MESSAGE" "$BASE" | git commit-tree "$TREE" "$@"
