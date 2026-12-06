@@ -457,6 +457,8 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_live_menu_title">「ライブ」を非表示</string>
     <string name="morphe_hide_live_streams_summary">ホームフィードと検索結果から現在ライブ配信中の動画を非表示にします。</string>
     <string name="morphe_hide_live_streams_title">ライブ配信を非表示</string>
+    <string name="morphe_hide_members_only_videos_summary">フィード、チャンネル ページ、関連動画に表示される「メンバー限定」バッジが付いた動画と、チャンネル ページのフィルタバーにある「メンバー限定」チップを非表示にします。</string>
+    <string name="morphe_hide_members_only_videos_title">「メンバー限定」動画を非表示</string>
     <string name="morphe_hide_memberships_menu_title">「メンバーシップ」を非表示</string>
     <string name="morphe_hide_movies_menu_title">「映画とテレビ番組」を非表示</string>
     <string name="morphe_hide_music_menu_title">「音楽」を非表示</string>
@@ -3296,7 +3298,7 @@ JavaScript クライアントの中では、「TV Simply」が推奨されます
     <string name="revanced_vot_target_language_title">翻訳先の言語</string>
     <string name="revanced_vot_time_sec">%d 秒</string>
     <string name="revanced_vot_translation_volume_summary">翻訳される音声トラックの音量です (0 ~ 100)。\nデフォルト値: 100</string>
-    <string name="revanced_vot_translation_volume_title">翻訳の音量</string>
+    <string name="revanced_vot_translation_volume_title">吹き替えの音量</string>
     <string name="revanced_vot_unavailable_live">ライブ配信では翻訳は利用できません</string>
     <string name="revanced_vot_unavailable_same_language">動画の音声はすでに翻訳先の言語になっています</string>
     <string name="revanced_vot_unavailable_too_long">動画が長すぎるため翻訳できません (最大 4 時間)。</string>
@@ -3317,8 +3319,6 @@ JavaScript クライアントの中では、「TV Simply」が推奨されます
     <string name="revanced_watch_history_type_entry_2">ドメインを置換</string>
     <string name="revanced_watch_history_type_entry_3">再生履歴をブロック</string>
     <string name="revanced_watch_history_type_title">再生履歴の種類</string>
-    <string name="revanced_watch_next_processing_delay_summary">自動再生の準備を開始するまでの遅延時間です (ミリ秒)。</string>
-    <string name="revanced_watch_next_processing_delay_title">自動再生時の事前読み込み処理の遅延</string>
     <string name="revanced_webview_cookies">Cookie</string>
     <string name="revanced_webview_data_sync_id">データ同期 ID</string>
     <string name="revanced_webview_intent_clear_cookies_on_shutdown">終了時に Cookie を消去</string>
