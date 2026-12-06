@@ -57,6 +57,7 @@ jobs:
           git show "$BASE:$SOURCE" > "$WORK/en.xml"
           git show "origin/$SYNC_BRANCH:$SOURCE" > "$WORK/sync-en.xml"
           git show "origin/$L10N_BRANCH:$SOURCE" > "$WORK/crowdin-en.xml"
+          # Source snapshots may differ; individual source strings are checked below.
           if ! cmp -s "$WORK/en.xml" "$WORK/sync-en.xml" || \
              ! cmp -s "$WORK/en.xml" "$WORK/crowdin-en.xml"; then
             echo 'Source snapshots differ; validating each string against upstream.'
