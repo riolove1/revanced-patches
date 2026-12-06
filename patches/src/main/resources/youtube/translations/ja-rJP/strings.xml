@@ -399,7 +399,6 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_fullscreen_large_seekbar_title">全画面表示でのシークバーを拡大</string>
     <string name="morphe_fullscreen_video_scale_button_fullscreen_only_summary">縦画面表示のプレーヤーの [画面の埋め方] ボタンを非表示にします。</string>
     <string name="morphe_fullscreen_video_scale_button_fullscreen_only_title">全画面表示でのみ表示</string>
-    <string name="morphe_fullscreen_video_scale_button_summary">タップすると、デフォルト → 引き伸ばす → ズーム → カスタム (設定済みの場合) → デフォルトの順に切り替わります。</string>
     <string name="morphe_fullscreen_video_scale_button_title">[画面の埋め方] ボタンを表示</string>
     <string name="morphe_fullscreen_video_scale_entry_stretch">引き伸ばす (縦横比を変更)</string>
     <string name="morphe_fullscreen_video_scale_entry_zoom">ズーム (映像端を切り落とす)</string>
@@ -3318,8 +3317,8 @@ JavaScript クライアントの中では、「TV Simply」が推奨されます
     <string name="revanced_watch_history_type_entry_2">ドメインを置換</string>
     <string name="revanced_watch_history_type_entry_3">再生履歴をブロック</string>
     <string name="revanced_watch_history_type_title">再生履歴の種類</string>
-    <string name="revanced_watch_next_processing_delay_summary">Watch Next レスポンスの処理を遅らせる時間 (ミリ秒) を設定します。</string>
-    <string name="revanced_watch_next_processing_delay_title">Watch Next レスポンスの処理遅延</string>
+    <string name="revanced_watch_next_processing_delay_summary">自動再生の準備を開始するまでの遅延時間です (ミリ秒)。</string>
+    <string name="revanced_watch_next_processing_delay_title">自動再生時の事前読み込み処理の遅延</string>
     <string name="revanced_webview_cookies">Cookie</string>
     <string name="revanced_webview_data_sync_id">データ同期 ID</string>
     <string name="revanced_webview_intent_clear_cookies_on_shutdown">終了時に Cookie を消去</string>
