@@ -1875,7 +1875,6 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_comments_panel_summary_on">コメントパネルを非表示にします。</string>
     <string name="revanced_hide_shorts_comments_panel_title">コメントパネルを非表示</string>
     <string name="revanced_shorts_ambient_mode_title">ショート動画でのアンビエント モード</string>
-    <string name="revanced_shorts_ambient_mode_summary">横長の動画など、画面全体に収まらないショート動画の周囲の余白を、動画の色に合わせた柔らかな光のエフェクトで埋めます。ショート動画の再生中はバッテリーの消費量が増加します。設定変更後に開いたショート動画から適用されます。</string>
     <string name="revanced_hide_shorts_floating_button_summary_off">[ショート] タブにある [このサウンドを使用する] などのフローティングボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_floating_button_summary_on">[ショート] タブにある [このサウンドを使用する] などのフローティングボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_floating_button_title">フローティングボタンを非表示</string>
