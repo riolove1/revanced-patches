@@ -1,0 +1,49 @@
+name: Dispatch lavinhoque33 translations on Crowdin sync
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+    branches: [japanese-lavinhoque33]
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Create or update upstream pull request (unchecked = preview only)'
+        type: boolean
+        default: false
+
+permissions: {}
+
+jobs:
+  dispatch:
+    # Only the trusted default branch and our own Crowdin PR may trigger submission.
+    if: >-
+      github.repository == 'riolove1/revanced-patches' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'pull_request_target' &&
+      github.event.pull_request.base.repo.id == 1191171389 &&
+      github.event.pull_request.base.ref == 'japanese-lavinhoque33' &&
+      github.event.pull_request.head.repo.id == 1191171389 &&
+      github.event.pull_request.head.ref == 'l10n_japanese-lavinhoque33'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      # No checkout, PR code, artifacts, caches, or personal access tokens.
+      - name: Dispatch trusted submission workflow
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISH: ${{ github.event_name == 'pull_request_target' || inputs.publish }}
+        run: |
+          set -euo pipefail
+          case "$PUBLISH" in
+            true|false) ;;
+            *) echo 'Unexpected publish value'; exit 1 ;;
+          esac
+          gh workflow run submit-lavinhoque33-ja.yml \
+            --repo riolove1/revanced-patches \
+            --ref main \
+            -f "publish=$PUBLISH"
+          echo "Submission workflow dispatched (publish=$PUBLISH)."
