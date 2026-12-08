@@ -386,6 +386,11 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_feed_long_press_menu_title">長押しで動画のメニューを開く</string>
     <string name="morphe_feed_watch_later_button_summary">フィード内の動画のサムネイルに [後で見る] ボタンを表示します。長押しすると [再生リストに保存] メニューが開きます。</string>
     <string name="morphe_feed_watch_later_button_title">サムネイルに [後で見る] ボタンを表示</string>
+    <string name="morphe_mark_as_watched_done">視聴済みにしました。</string>
+    <string name="morphe_mark_as_watched_failed">視聴済みにできませんでした。</string>
+    <string name="morphe_mark_as_watched_flyout_action">視聴済みにする</string>
+    <string name="morphe_mark_as_watched_flyout_button_summary">フィードの動画メニューに [視聴済みにする] を追加します。タップすると、動画を再生せずに再生履歴に追加できます。\n\nログアウト中、シークレット モードやゴーストモードの使用中、または再生履歴をブロックしている場合は使用できません。</string>
+    <string name="morphe_mark_as_watched_flyout_button_title">動画メニューに [視聴済みにする] を表示</string>
     <string name="morphe_force_animations_entry_always_off">常にオフ</string>
     <string name="morphe_force_animations_entry_always_on">常にオン</string>
     <string name="morphe_force_animations_entry_default">デフォルト</string>
@@ -1119,6 +1124,9 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_disable_playlist_autoplay_summary_off">再生リストが自動的に次の動画へ進まないようにします。</string>
     <string name="revanced_disable_playlist_autoplay_summary_on">再生リストが自動的に次の動画へ進まないようにします。</string>
     <string name="revanced_disable_playlist_autoplay_title">再生リストの自動再生を無効化</string>
+    <string name="morphe_smooth_seekbar_title">シークバーの動きを滑らかにする</string>
+    <string name="morphe_smooth_seekbar_summary_on">動画の再生中にシークバーの再生位置が滑らかに移動するようにします。</string>
+    <string name="morphe_smooth_seekbar_summary_off">動画の再生中にシークバーの再生位置が滑らかに移動するようにします。</string>
     <string name="revanced_disable_quic_protocol_summary">"CronetEngine の QUIC プロトコルを無効にします。これにより動画の読み込み速度が多少改善されます。"</string>
     <string name="revanced_disable_resuming_miniplayer_summary_off">&lt;b&gt;ミニプレーヤー (続きを見る)&lt;/b&gt; をアプリ起動時に再開しないようにします。&lt;br&gt;&lt;br&gt;注意: &lt;br&gt;・&lt;b&gt;ミニプレーヤーの再開 (続きを見る)&lt;/b&gt; は YouTube Premium 加入者専用の機能です。&lt;br&gt;・これを有効にすることにより、&lt;b&gt;ミニプレーヤーの再開(続きを見る)&lt;/b&gt; が強制的に有効になるわけではありません。</string>
     <string name="revanced_disable_resuming_miniplayer_summary_on">&lt;b&gt;ミニプレーヤー (続きを見る)&lt;/b&gt; をアプリ起動時に再開しないようにします。&lt;br&gt;&lt;br&gt;注意: &lt;br&gt;・&lt;b&gt;ミニプレーヤーの再開 (続きを見る)&lt;/b&gt; は YouTube Premium 加入者専用の機能です。&lt;br&gt;・これを有効にすることにより、&lt;b&gt;ミニプレーヤーの再開 (続きを見る)&lt;/b&gt; が強制的に有効になるわけではありません。</string>
@@ -1919,6 +1927,7 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_hide_shorts_comments_panel_summary_on">コメントパネルを非表示にします。</string>
     <string name="revanced_hide_shorts_comments_panel_title">コメントパネルを非表示</string>
     <string name="revanced_shorts_ambient_mode_title">ショート動画でのアンビエント モード</string>
+    <string name="revanced_shorts_ambient_mode_summary">横長の動画など、画面全体を埋めないショート動画の周囲の余白や、ステータスバーとナビゲーションバーに、動画の色に合わせた淡い光のエフェクトを表示します。\n\nショート動画の再生中はバッテリーの消費量が増加します。この設定を変更した後に開いたショート動画に適用されます。</string>
     <string name="revanced_hide_shorts_floating_button_summary_off">[ショート] タブにある [このサウンドを使用する] などのフローティングボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_floating_button_summary_on">[ショート] タブにある [このサウンドを使用する] などのフローティングボタンを非表示にします。</string>
     <string name="revanced_hide_shorts_floating_button_title">フローティングボタンを非表示</string>
@@ -2252,6 +2261,14 @@ API キーは決して共有しないでください。キーにアクセスで�
     <string name="revanced_miniplayer_rounded_corners_summary_off">ミニプレーヤーの角を丸くします。</string>
     <string name="revanced_miniplayer_rounded_corners_summary_on">ミニプレーヤーの角を丸くします。</string>
     <string name="revanced_miniplayer_rounded_corners_title">角の丸みを有効化</string>
+    <string name="revanced_miniplayer_snap_to_sides_summary_off">ミニプレーヤーを画面の左右のうち近い方の端に寄せます。\n\nドラッグして指を離した位置の高さを維持します。勢いよくスワイプすると、その方向の画面端に移動します。スクロール中もその高さを維持するには、[スクロール中の自動移動を停止] をオンにしてください。</string>
+    <string name="revanced_miniplayer_snap_to_sides_summary_on">"ミニプレーヤーを画面の左右のうち近い方の端に寄せます。
+
+ドラッグして指を離した位置の高さを維持します。勢いよくスワイプすると、その方向の画面端に移動します。スクロール中もその高さを維持するには、[スクロール中の自動移動を停止] をオンにしてください。"</string>
+    <string name="revanced_miniplayer_snap_to_sides_title">近い方の画面端に寄せる</string>
+    <string name="revanced_miniplayer_stop_auto_move_on_scroll_summary_off">スクロール中にナビゲーションバーの表示と非表示が切り替わっても、ミニプレーヤーの位置を維持します。</string>
+    <string name="revanced_miniplayer_stop_auto_move_on_scroll_summary_on">スクロール中にナビゲーションバーの表示と非表示が切り替わっても、ミニプレーヤーの位置を維持します。</string>
+    <string name="revanced_miniplayer_stop_auto_move_on_scroll_title">スクロール中の自動移動を停止</string>
     <string name="revanced_miniplayer_type_entry_2">最小</string>
     <string name="revanced_miniplayer_type_entry_3">横長 2</string>
     <string name="revanced_miniplayer_type_entry_4">モダン 1</string>
@@ -2374,6 +2391,11 @@ API キーを取得するには、ここをタップしてください。"</stri
     <string name="revanced_show_offline_library_button_title">[マイページ] タブにダウンロードボタンを表示</string>
     <string name="revanced_show_offline_library_button_summary_on">[マイページ] タブ内の [設定] ボタンの横に [ダウンロード] ボタンを追加し、オフラインライブラリを開けるようにします。</string>
     <string name="revanced_show_offline_library_button_summary_off">[マイページ] タブ内の [設定] ボタンの横に [ダウンロード] ボタンを追加し、オフラインライブラリを開けるようにします。</string>
+    <string name="revanced_offline_download_options_summary">内蔵ダウンローダーのコーデック、画質の範囲、フォルダ、ファイル名、サムネイル、再生履歴を設定します。</string>
+    <string name="revanced_offline_category_watch_history">再生履歴</string>
+    <string name="morphe_mark_downloads_as_watched_title">ダウンロードした動画を視聴済みにする</string>
+    <string name="morphe_mark_downloads_as_watched_summary_on">"ダウンロードした動画の保存が完了すると、YouTube の再生履歴に追加します。\n\nログアウト中、シークレット モードやゴーストモードの使用中、または再生履歴をブロックしている場合は追加されません。"</string>
+    <string name="morphe_mark_downloads_as_watched_summary_off">ダウンロードした動画の保存が完了すると、YouTube の再生履歴に追加します。\n\nログアウト中、シークレット モードやゴーストモードの使用中、または再生履歴をブロックしている場合は追加されません。</string>
     <string name="revanced_open_offline_library_title">オフラインライブラリを開く</string>
     <string name="revanced_open_offline_library_summary">内蔵ダウンローダーでダウンロードした動画です。</string>
     <string name="revanced_offline_notification_channel_downloads">動画のダウンロード</string>
@@ -3424,6 +3446,21 @@ JavaScript クライアントの中では、「TV Simply」が推奨されます
     <string name="revanced_yandex_transcribe_subtitles_language_title">Yandex 文字起こしの言語</string>
     <string name="revanced_yandex_transcribe_subtitles_summary">Gemini の代わりに Yandex の文字起こしを使用します。Yandex はより高速で信頼性が高く、API キーは不要です。</string>
     <string name="revanced_yandex_transcribe_subtitles_title">Yandex 文字起こし</string>
+    <string name="morphe_ghost_play_mode_active_summary">現在のセッションで視聴する動画にゴーストモードを適用します。検索内容はアカウントの検索履歴に保存されません。</string>
+    <string name="morphe_ghost_play_external_links_title">他のアプリから開く動画</string>
+    <string name="morphe_ghost_play_external_links_entry_normal">通常どおり開く</string>
+    <string name="morphe_ghost_play_external_links_entry_ask">毎回確認</string>
+    <string name="morphe_ghost_play_external_links_entry_ghost">常にゴーストモードで開く</string>
+    <string name="morphe_ghost_play_external_links_open_ghost">ゴーストモードで開く</string>
+    <string name="morphe_ghost_play_external_links_open_ghost_hint">再生履歴やおすすめ動画に影響しません。</string>
+    <string name="morphe_ghost_play_external_links_open_normally_hint">通常どおり再生履歴に保存されます。</string>
+    <string name="morphe_ghost_play_external_links_remember">選択内容を記憶</string>
+    <string name="morphe_ghost_play_external_links_remembered_toast">保存しました。ゴーストモードの設定で変更できます。</string>
+    <string name="morphe_ghost_play_external_links_no_details">動画の詳細を読み込めませんでした。</string>
+    <string name="morphe_ghost_play_external_links_share_title">共有メニューに追加</string>
+    <string name="morphe_ghost_play_external_links_share_summary">他のアプリから共有された YouTube のリンクを、上記で選択した方法で開きます。</string>
+    <string name="morphe_ghost_play_share_label">YouTube のリンクを開く</string>
+    <string name="morphe_ghost_play_share_no_link_toast">共有されたテキストに YouTube のリンクが見つかりませんでした。</string>
     <string name="morphe_ghost_play_view_history_summary_count">このデバイスに %1$d 件の動画の視聴履歴が保存されています (%2$s)。タップして履歴を確認するか、再生を再開してください。</string>
     <string name="morphe_ghost_play_view_history_summary_empty">まだ動画が記録されていません。</string>
     <string name="morphe_ghost_play_toolbar_timed_badge">%d 分</string>
