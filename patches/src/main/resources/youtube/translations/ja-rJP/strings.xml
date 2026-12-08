@@ -397,12 +397,28 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_force_original_audio_summary_on">オリジナルの音声トラック (言語) を使用します。\n\nオートダビングを含む吹き替えの音声トラックは使用されません。</string>
     <string name="morphe_force_original_audio_title">オリジナルの音声を強制的に使用</string>
     <string name="morphe_fullscreen_large_seekbar_title">全画面表示でのシークバーを拡大</string>
+    <string name="morphe_fullscreen_video_alignment_button_summary">全画面表示でタップすると、上寄せ → 中央 → 下寄せ → 上寄せの順に切り替わります。</string>
+    <string name="morphe_fullscreen_video_alignment_button_title">動画の上下位置を切り替えるボタンを表示</string>
+    <string name="morphe_fullscreen_video_alignment_entry_bottom">下寄せ</string>
+    <string name="morphe_fullscreen_video_alignment_entry_center">中央</string>
+    <string name="morphe_fullscreen_video_alignment_entry_top">上寄せ</string>
+    <string name="morphe_fullscreen_video_alignment_title">全画面表示での動画の上下位置</string>
     <string name="morphe_fullscreen_video_scale_button_fullscreen_only_summary">縦画面表示のプレーヤーの [画面の埋め方] ボタンを非表示にします。</string>
     <string name="morphe_fullscreen_video_scale_button_fullscreen_only_title">全画面表示でのみ表示</string>
+    <string name="morphe_fullscreen_video_scale_button_summary">タップすると、デフォルト → 引き伸ばす → ズーム → カスタム (設定済みの場合) → デフォルトの順に切り替わります。</string>
     <string name="morphe_fullscreen_video_scale_button_title">[画面の埋め方] ボタンを表示</string>
+    <string name="morphe_fullscreen_video_scale_custom_target_entry_percent">幅と高さ</string>
+    <string name="morphe_fullscreen_video_scale_custom_target_entry_ratio_16_10">16:10 の表示領域</string>
+    <string name="morphe_fullscreen_video_scale_custom_target_entry_ratio_3_2">3:2 の表示領域</string>
+    <string name="morphe_fullscreen_video_scale_custom_target_title">動画の形状をカスタマイズ</string>
+    <string name="morphe_fullscreen_video_scale_entry_custom">カスタム (「デフォルト」と「引き伸ばす」の中間)</string>
     <string name="morphe_fullscreen_video_scale_entry_stretch">引き伸ばす (縦横比を変更)</string>
     <string name="morphe_fullscreen_video_scale_entry_zoom">ズーム (映像端を切り落とす)</string>
+    <string name="morphe_fullscreen_video_scale_height_summary" formatted="false">デフォルトの高さと画面いっぱいに引き伸ばしたときの高さの差を基準に、動画を縦方向に引き伸ばす割合を設定します。0% ではデフォルトの高さを維持し、100% では画面の高さいっぱいに表示します。映像の切り抜きやズームは行われません。</string>
+    <string name="morphe_fullscreen_video_scale_height_title">動画の高さをカスタマイズ</string>
     <string name="morphe_fullscreen_video_scale_title">全画面表示での画面の埋め方</string>
+    <string name="morphe_fullscreen_video_scale_width_summary" formatted="false">デフォルトの幅と画面いっぱいに引き伸ばしたときの幅の差を基準に、動画を横方向に引き伸ばす割合を設定します。0% ではデフォルトの幅を維持し、100% では画面の幅いっぱいに表示します。映像の切り抜きやズームは行われません。</string>
+    <string name="morphe_fullscreen_video_scale_width_title">動画の幅をカスタマイズ</string>
     <string name="morphe_hide_aislist_about_summary">"AiSList が AI 生成コンテンツを投稿していると判断したチャンネルの動画を、ホームと検索結果から除外します。
 
 制限事項:
@@ -427,6 +443,9 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_auto_dubbed_label_title">「オートダビング版」ラベルを非表示</string>
     <string name="morphe_hide_channel_buttons_summary">検索結果のチャンネルプロフィールにある [チャンネル登録]、[チャンネルを見る]、[コミュニティ]、[YouTube Music] などのボタンを非表示にします。</string>
     <string name="morphe_hide_channel_buttons_title">チャンネルのボタンを非表示</string>
+    <string name="morphe_hide_chapters_button_summary_off">再生位置の時間表示の横にあるチャプター ボタンを非表示にします。</string>
+    <string name="morphe_hide_chapters_button_summary_on">再生位置の時間表示の横にあるチャプター ボタンを非表示にします。</string>
+    <string name="morphe_hide_chapters_button_title">チャプター ボタンを非表示</string>
     <string name="morphe_hide_comments_gif_button_summary_off">コメント入力欄の [GIF] ボタンを非表示にします。</string>
     <string name="morphe_hide_comments_gif_button_summary_on">コメント入力欄の [GIF] ボタンを非表示にします。</string>
     <string name="morphe_hide_comments_gif_button_title">[GIF] ボタンを非表示</string>
@@ -436,6 +455,9 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_comments_live_chat_scroll_to_bottom_button_summary_off">ライブチャットの最下部に移動するボタンを非表示にします。</string>
     <string name="morphe_hide_comments_live_chat_scroll_to_bottom_button_summary_on">ライブチャットの最下部に移動するボタンを非表示にします。</string>
     <string name="morphe_hide_comments_live_chat_scroll_to_bottom_button_title">ライブチャットの最下部に移動するボタンを非表示</string>
+    <string name="morphe_hide_comments_visit_the_community_section_summary_off">コメント欄にある「コミュニティにアクセス」セクションを非表示にします。</string>
+    <string name="morphe_hide_comments_visit_the_community_section_summary_on">コメント欄にある「コミュニティにアクセス」セクションを非表示にします。</string>
+    <string name="morphe_hide_comments_visit_the_community_section_title">「コミュニティにアクセス」セクションを非表示</string>
     <string name="morphe_hide_courses_menu_title">「コース」を非表示</string>
     <string name="morphe_hide_explore_button_title">[探索] ボタンを非表示</string>
     <string name="morphe_hide_fashion_menu_title">「ファッションと美容」を非表示</string>
@@ -445,6 +467,9 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_get_premium_button_title">「Premium を購入」ボタンを非表示</string>
     <string name="morphe_hide_hype_menu_title">「ハイプ」を非表示</string>
     <string name="morphe_hide_hyped_label_title">「大盛り上がり」ラベルを非表示</string>
+    <string name="morphe_hide_in_this_video_button_summary_off">再生位置の時間表示の横にある [この動画内] ボタンを非表示にします。</string>
+    <string name="morphe_hide_in_this_video_button_summary_on">再生位置の時間表示の横にある [この動画内] ボタンを非表示にします。</string>
+    <string name="morphe_hide_in_this_video_button_title">[この動画内] ボタンを非表示</string>
     <string name="morphe_hide_invite_to_message_card_summary">通知タブのメッセージセクションに表示される招待カードを非表示にします。</string>
     <string name="morphe_hide_invite_to_message_card_title">「他のユーザーをメッセージに招待」カードを非表示</string>
     <string name="morphe_hide_learning_menu_title">「学び」を非表示</string>
@@ -477,6 +502,8 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_post_like_dislike_buttons_title">高評価ボタンと低評価ボタンを非表示</string>
     <string name="morphe_hide_post_share_button_summary">投稿画像のダウンロードボタンは共有ボタンの隣に表示されるため、こちらも非表示になります</string>
     <string name="morphe_hide_post_share_button_title">共有ボタンを非表示</string>
+    <string name="morphe_hide_premium_exclusive_videos_summary">フィード、検索結果、関連動画に表示される「Premium」バッジが付いた、YouTube Premium メンバーのみが再生できる動画を非表示にします。</string>
+    <string name="morphe_hide_premium_exclusive_videos_title">Premium 限定動画を非表示</string>
     <string name="morphe_hide_privacy_tos_footer_title">最下部の規約とプライバシーに関する項目を非表示</string>
     <string name="morphe_hide_shopping_menu_title">「ショッピング」を非表示</string>
     <string name="morphe_hide_sports_menu_title">「スポーツ」を非表示</string>
@@ -485,6 +512,17 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_stats_hidden_all_reset_title">全期間の除外動画数をリセットしますか？</string>
     <string name="morphe_hide_stats_hidden_all_title">全期間の除外動画数</string>
     <string name="morphe_hide_sync_button_title">[動画に同期] ボタンを非表示</string>
+    <string name="morphe_hide_videos_by_duration_about_summary">"[ホーム] タブ、[登録チャンネル] タブ、検索結果の動画を再生時間に基づいて非表示にします。
+
+制限事項:
+・ライブ配信、ショート動画、再生リスト、ミックスリストは非表示になりません。
+・再生時間が不明な動画は非表示になりません。"</string>
+    <string name="morphe_hide_videos_by_duration_about_title">再生時間フィルタについて</string>
+    <string name="morphe_hide_videos_by_duration_category_title">再生時間フィルタ</string>
+    <string name="morphe_hide_videos_by_duration_home_title">[ホーム] タブの動画を再生時間で非表示</string>
+    <string name="morphe_hide_videos_by_duration_maximum_summary">指定した再生時間より長い動画を非表示にします。0 の場合は上限を設定しません。</string>
+    <string name="morphe_hide_videos_by_duration_maximum_title">最大再生時間 (分)</string>
+    <string name="morphe_hide_videos_by_duration_minimum_summary">指定した再生時間より短い動画を非表示にします。0 の場合は下限を設定しません。</string>
     <!-- Translations of this should not be longer than the original English text, otherwise the text can be clipped and not entirely shown. -->
     <string name="morphe_hide_youtube_create_menu_title">「YouTube Create」を非表示</string>
     <string name="morphe_hide_youtube_kids_menu_title">「YouTube Kids」を非表示</string>
@@ -759,6 +797,12 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_theme_entry_white">White</string>
     <string name="morphe_theme_settings_summary">アプリのテーマ、外観、ブランディングをカスタマイズできます。</string>
     <string name="morphe_theme_settings_title">テーマの設定</string>
+    <string name="morphe_video_effects_custom_copy_error">エラー内容をコピー</string>
+    <string name="morphe_video_effects_custom_save_anyway">そのまま保存</string>
+    <string name="morphe_video_effects_custom_delete_title">エフェクトを削除しますか？</string>
+    <string name="morphe_video_effects_custom_delete_message">「%s」が削除されます。</string>
+    <string name="morphe_name">名前</string>
+    <string name="morphe_copy_code">コードをコピー</string>
     <string name="morphe_ungroup_notifications_title">通知のグループ化を解除</string>
     <string name="morphe_video_action_bar_layout_entry_2">クラシック（1 行）</string>
     <string name="morphe_video_action_bar_layout_title">動画アクションバーのレイアウト</string>
@@ -2338,6 +2382,7 @@ API キーを取得するには、ここをタップしてください。"</stri
     <string name="revanced_offline_picker_subtitle">ダウンロード画質</string>
     <string name="revanced_offline_picker_footer">"動画の保存先: %1$s\n音声の保存先: %2$s"</string>
     <string name="revanced_offline_picker_vp9_hint">WebM 形式 (Opus 音声)</string>
+    <string name="revanced_offline_audio_track_hint">音声トラックを 1 つ選択してください。</string>
     <string name="revanced_offline_picker_av1_unplayable">このデバイスでは再生できません。</string>
     <string name="revanced_offline_av1_unplayable_toast">このデバイスではこの AV1 動画を再生できない可能性があります。映像が表示されないままになる場合があります。</string>
     <string name="revanced_offline_no_formats">この動画でダウンロード可能な画質が見つかりませんでした。</string>
@@ -2415,6 +2460,7 @@ API キーを取得するには、ここをタップしてください。"</stri
     <string name="revanced_preference_category_quick_actions">クイックアクション</string>
     <string name="revanced_preference_category_shorts_menu_items">メニュー項目</string>
     <string name="revanced_preference_category_shorts_shelf">ショート動画欄</string>
+    <string name="revanced_preference_category_shorts_swipe_gestures">ショート動画のスワイプ ジェスチャー</string>
     <string name="revanced_preference_category_suggested_actions">推奨されるアクション</string>
     <string name="revanced_preference_category_video_quality">画質</string>
     <string name="revanced_preference_category_view_counts_filter">再生回数フィルター</string>
@@ -2934,6 +2980,12 @@ Cookie の使用は万能薬ではありません。
     <string name="revanced_shorts_autoplay_disabled_toast">ショート動画の自動再生は無効になっています。</string>
     <string name="revanced_shorts_autoplay_enabled_toast">ショート動画の自動再生は有効になっています。</string>
     <string name="revanced_shorts_autoplay_summary">現在のショート動画をリピートするのではなく自動的に次のショート動画を再生します。</string>
+    <string name="revanced_shorts_clear_screen_button_label">クリア</string>
+    <string name="revanced_shorts_clear_screen_button_summary_off">ショート動画の高評価ボタンの上にクリアスクリーン ボタンを追加します。\n\nタップすると、ショート動画のメニューからクリアスクリーン モードを有効にした場合と同様に、操作ボタンなどを非表示にできます。再表示するには、画面を元に戻すボタンをタップしてください。</string>
+    <string name="revanced_shorts_clear_screen_button_summary_on">"ショート動画の高評価ボタンの上にクリアスクリーン ボタンを追加します。
+
+タップすると、ショート動画のメニューからクリアスクリーン モードを有効にした場合と同様に、操作ボタンなどを非表示にできます。再表示するには、画面を元に戻すボタンをタップしてください。"</string>
+    <string name="revanced_shorts_clear_screen_button_title">クリアスクリーン ボタン</string>
     <string name="revanced_shorts_custom_actions_about_about_summary">"この機能はまだ実験段階であるため、完璧に動作するという保証はありません。
 
 ほとんどのバグはクライアント側の制限により修正できないため、テスト目的でのみ使用してください。"</string>
@@ -3170,6 +3222,10 @@ JavaScript クライアントの中では、「TV Simply」が推奨されます
 
 画面の上半分を左右にスワイプして再生位置を移動できます。"</string>
     <string name="revanced_swipe_seek_title">シークジェスチャーを有効化</string>
+    <string name="revanced_swipe_shorts_bottom_zone_title">ショート動画の下端での水平スワイプ</string>
+    <string name="revanced_swipe_shorts_horizontal_zone_summary">設定した水平スワイプ操作を使用できる上下端の領域を、ショート動画の高さに対する割合で設定します。この領域外から始めたスワイプや上下方向のスワイプでは、通常どおりショート動画を切り替えることができます。</string>
+    <string name="revanced_swipe_shorts_horizontal_zone_title">ショート動画の水平スワイプ領域</string>
+    <string name="revanced_swipe_shorts_top_zone_title">ショート動画の上端での水平スワイプ</string>
     <string name="revanced_swipe_speed_distance_summary">再生速度を変更するためにスワイプするピクセル数です。値を小さくすると再生速度の変化が速くなり、大きくすると遅くなります (1 ~ 1000)。</string>
     <string name="revanced_swipe_speed_distance_title">再生速度の距離</string>
     <string name="revanced_swipe_speed_summary_off">全画面表示での再生速度調整ジェスチャーを有効にします。\n\n画面の下半分を左右にスワイプして再生速度を調整できます。</string>
