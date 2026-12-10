@@ -858,9 +858,6 @@ AI により短いコードを作成するよう依頼するか、コードを�
     <string name="morphe_vot_cost_free">無料</string>
     <string name="morphe_vot_cost_per_hour">動画再生時間 100 時間あたり %s</string>
     <string name="morphe_vot_enabled_title">吹き替え翻訳</string>
-    <string name="morphe_vot_export_api_key_warning">"あなたの設定には OpenRouter API キーが含まれています。
-
-API キーは決して共有しないでください。キーにアクセスできる人は誰でも、あなたの OpenRouter クレジットを使用できてしまいます。"</string>
     <string name="morphe_vot_http_error_message">"翻訳サービスが HTTP エラー %s を返しました。あなたの IP アドレスに対して、最大 24 時間のレート制限が適用された可能性があります。
 
 翻訳機能の利用を続けるには、設定で別の翻訳プロバイダーに切り替えるか、VPN を使用してください。"</string>
