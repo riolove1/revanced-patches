@@ -492,6 +492,8 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_movies_menu_title">「映画とテレビ番組」を非表示</string>
     <string name="morphe_hide_music_menu_title">「音楽」を非表示</string>
     <string name="morphe_hide_news_menu_title">「ニュース」を非表示</string>
+    <string name="morphe_hide_notification_media_prev_next_summary">メディア通知とロック画面の [前へ] / [次へ] ボタンを非表示にし、ヘッドホンからの対応する操作も無効にします。</string>
+    <string name="morphe_hide_notification_media_prev_next_title">[前へ] / [次へ] ボタンを非表示 (通知コントロール)</string>
     <string name="morphe_hide_playables_menu_title">「ゲームルーム」を非表示</string>
     <string name="morphe_hide_player_flyout_audio_track_not_available">"[音声トラック] メニューは表示されません。
 
@@ -509,6 +511,8 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_hide_premium_exclusive_videos_summary">フィード、検索結果、関連動画に表示される「Premium」バッジが付いた、YouTube Premium メンバーのみが再生できる動画を非表示にします。</string>
     <string name="morphe_hide_premium_exclusive_videos_title">Premium 限定動画を非表示</string>
     <string name="morphe_hide_privacy_tos_footer_title">最下部の規約とプライバシーに関する項目を非表示</string>
+    <string name="morphe_hide_search_ask_summary">検索ボックスの [質問する] ボタンと、その入力ヒントを非表示にします。</string>
+    <string name="morphe_hide_search_ask_title">検索欄の [質問する] ボタンを非表示</string>
     <string name="morphe_hide_shopping_menu_title">「ショッピング」を非表示</string>
     <string name="morphe_hide_sports_menu_title">「スポーツ」を非表示</string>
     <string name="morphe_hide_stats_hidden_24h_reset_title">直近 24 時間の除外動画数をリセットしますか？</string>
@@ -571,6 +575,8 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
 この問題を解決するには、[動画ストリームを偽装] をオンにして、[偽装するクライアント] を「TV Simply」または「visionOS」に変更してください。"</string>
     <string name="morphe_livestream_dvr_summary">本来はシーク機能が制限される場合も含め、すべてのライブ配信でシーク機能が利用可能になります</string>
     <string name="morphe_livestream_dvr_title">すべてのライブ配信で DVR を有効化</string>
+    <string name="morphe_local_queue_added">キューに追加しました。</string>
+    <string name="morphe_local_queue_clear">すべて削除</string>
     <string name="morphe_music_package_name_summary">YouTube Music の代わりに呼び出すインストール済みの音楽アプリのパッケージ名です。</string>
     <string name="morphe_music_package_name_title">音楽アプリのパッケージ名</string>
     <string name="morphe_navigation_bar_glass_opacity_summary">ガラス風ナビゲーション バーの不透明度を調整します (0 は透明、100 は不透明)。</string>
