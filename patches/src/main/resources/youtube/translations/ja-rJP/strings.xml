@@ -1432,7 +1432,6 @@ AI により短いコードを作成するよう依頼するか、コードを�
 ・ディスプレイが実際には HDR に対応していない場合、色合いが正常に表示されない可能性があります。
 ・デコーダーが HDR に対応していない場合、動画を再生できない可能性があります。
 ・HDR は依然として [動画ストリームを偽装] のクライアントに依存します。"</string>
-    <!-- modified by lavinhoque33, 2026-10-15: Force system font strings. -->
     <string name="revanced_fullscreen_ads_closed_toast">全画面広告を閉じました。</string>
     <string name="revanced_gemini_cancelled">キャンセルしました</string>
     <string name="revanced_gemini_chat_input_hint">この動画について質問</string>
