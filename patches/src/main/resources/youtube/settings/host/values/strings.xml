@@ -209,6 +209,9 @@ Tap the continue button and allow optimization changes"</string>
     <string name="gms_core_settings_summary">To receive notifications in RVX, enable Cloud Messaging</string>
     <string name="gms_core_settings_title">Open GmsCore settings</string>
     <string name="gms_core_toast_not_installed_message">GmsCore is not installed. Install it</string>
+    <string name="morphe_gms_core_remote_auth_not_available">Requires updating to the latest MicroG-RE</string>
+    <string name="morphe_gms_core_remote_auth_summary">Allows signing in to other Google apps, such as Android VR, with the account that is signed in to GmsCore</string>
+    <string name="morphe_gms_core_remote_auth_title">Sign in to Google apps</string>
     <string name="morphe_ads_channel_whitelist_title">Channel ad whitelist</string>
     <string name="morphe_aislist_submit_already_blocklisted">This channel is already on the AiSList blocklist</string>
     <string name="morphe_aislist_submit_already_warnlisted">This channel is already on the AiSList warnlist</string>
@@ -884,6 +887,10 @@ Not used while Unlock queue or Premium-style queue is on"</string>
     <string name="morphe_enable_shorts_incognito_scrolling_summary">Shows more Shorts while incognito without
         using your watch history. Shorts ads may still appear even with Hide video ads on</string>
     <string name="morphe_enable_shorts_incognito_scrolling_title">Enable scrolling in incognito</string>
+    <string name="morphe_settings_new_indicator_clear_dialog_message">The dot is removed from all new settings and options. Settings added by future updates are still highlighted.</string>
+    <string name="morphe_settings_new_indicator_clear_dialog_title">Mark all settings as seen?</string>
+    <string name="morphe_settings_new_indicator_clear_summary">Remove the dot from all new settings and options</string>
+    <string name="morphe_settings_new_indicator_clear_title">Mark all settings as seen</string>
     <string name="morphe_settings_new_indicator_days_summary">Maximum number of days new settings and options are highlighted. Dots fade after viewing</string>
     <string name="morphe_settings_new_indicator_days_title">Highlight new settings</string>
     <string name="morphe_shorts_download_flyout_title">Download</string>
@@ -946,6 +953,9 @@ Install it to fix video playback</string>
     <string name="morphe_spoof_video_streams_screen_title">Spoof video streams</string>
     <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary">Android VR requires a separate sign-in. Tap here to continue</string>
     <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary_disabled">To use this feature, change \'Default client\' to Android VR</string>
+    <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary_disabled_remote">"Controlled by GmsCore
+
+To use the device code sign in, turn off \'Sign in to Google apps\'"</string>
     <string name="morphe_spoof_video_streams_sign_in_android_vr_about_summary_signed_in">Currently signed into Android VR</string>
     <string name="morphe_spoof_video_streams_sign_in_android_vr_about_title">Android VR sign in</string>
     <string name="morphe_spoof_video_streams_sign_in_android_vr_activation_code_dialog_message">"Activation code: %s
@@ -3790,6 +3800,11 @@ Tap it to download the Short with the downloader chosen in the download settings
 
 Tap it to change the video quality of the Short, the same as Quality in the Shorts menu"</string>
     <string name="revanced_shorts_quality_button_title">Quality button</string>
+    <string name="revanced_shorts_view_count_summary_off">View count is not shown in the Shorts buttons</string>
+    <string name="revanced_shorts_view_count_summary_on">"View count of the Short is shown above the Like button
+
+It is not shown for a Short that has none"</string>
+    <string name="revanced_shorts_view_count_title">Show view count</string>
     <string name="revanced_show_search_button_summary_off">Search button is not shown</string>
     <string name="revanced_show_search_button_title">Show Search</string>
     <string name="revanced_show_settings_button_summary_off">Settings button is not shown</string>
