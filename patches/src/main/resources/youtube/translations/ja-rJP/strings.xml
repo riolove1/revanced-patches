@@ -2658,7 +2658,6 @@ API キーを取得するには、ここをタップしてください。"</stri
     <string name="revanced_offline_download_preparing">ダウンロードの準備中…</string>
     <string name="revanced_offline_download_queued">待機中</string>
     <string name="revanced_offline_download_starting">ダウンロードを開始中…</string>
-    <string name="revanced_offline_download_progress">ダウンロード中 (%d%%)</string>
     <string name="revanced_offline_download_pausing">一時停止処理中…</string>
     <string name="revanced_offline_download_paused">一時停止中</string>
     <string name="revanced_offline_download_waiting">接続待機中…</string>
