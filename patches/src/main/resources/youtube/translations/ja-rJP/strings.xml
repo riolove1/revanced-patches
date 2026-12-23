@@ -384,7 +384,6 @@ DeArrow.ajay.app を開くには、ここをタップしてください。"</str
     <string name="morphe_home_feed_channel_names_summary">YouTube からチャンネル名を取得できる場合、[ホーム] タブの動画のタイトルの下に、ハンドル (@) の代わりにチャンネル名を表示します。</string>
     <string name="morphe_feed_long_press_menu_summary">フィード内の動画のどこを長押ししても、フライアウトメニューが開きます。</string>
     <string name="morphe_feed_long_press_menu_title">長押しで動画のメニューを開く</string>
-    <string name="morphe_feed_watch_later_button_summary">フィード内の動画のサムネイルに [後で見る] ボタンを表示します。長押しすると [再生リストに保存] メニューが開きます。</string>
     <string name="morphe_feed_watch_later_button_title">サムネイルに [後で見る] ボタンを表示</string>
     <string name="morphe_mark_as_watched_done">視聴済みにしました。</string>
     <string name="morphe_mark_as_watched_failed">視聴済みにできませんでした。</string>
